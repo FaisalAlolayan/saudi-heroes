@@ -745,22 +745,16 @@
     "source": "south",
     "pieces": [
      {
-      "name_ar": "الإزار",
-      "name_en": "Izar",
-      "desc_ar": "قطعة تُلف على الجزء السفلي من الجسم",
-      "desc_en": "a cloth wrapped around the lower body"
+      "name_ar": "ثوب أبيض",
+      "name_en": "White thobe",
+      "desc_ar": "ثوب طويل. اعتُمد بدل الإزار والشمزي بقرار معدّ المشروع، لأن الإزار غير شائع في لباس المنطقة اليوم",
+      "desc_en": "a long robe. Chosen instead of the izar and shamzi by the project author, because the izar is not common in the region’s dress today"
      },
      {
-      "name_ar": "الشمزي",
-      "name_en": "Shamzi",
-      "desc_ar": "قميص مفتوح من الأمام",
-      "desc_en": "a shirt open at the front"
-     },
-     {
-      "name_ar": "الحزام",
-      "name_en": "Belt",
-      "desc_ar": "حزام جلدي",
-      "desc_en": "a leather belt"
+      "name_ar": "المحزم",
+      "name_en": "Mihzam (belt)",
+      "desc_ar": "حزام يُلبس على الوسط يذكره الدليل في زي رجال المنطقة الجنوبية؛ يُرسم للأطفال بلا خنجر",
+      "desc_en": "a waist belt the guide lists in men’s dress for the Southern Region; drawn for children without a dagger"
      },
      {
       "name_ar": "غترة بيضاء",
@@ -770,21 +764,17 @@
      }
     ],
     "needs_ar": [
-     "الصمادة والإزار في بيئة عسير الجبلية تحديدًا: مرجع مصوّر",
-     "الحزام للأطفال: يُرسم بلا خنجر"
+     "الجبّة التي يذكرها الدليل للمنطقة الجنوبية: مرجع مصوّر لشكلها"
     ],
     "needs_en": [
-     "The smadah and izar in Asir’s mountain environment specifically: illustrated reference",
-     "Children’s belt: drawn without a dagger"
+     "The jubbah the guide lists for the Southern Region: an illustrated reference for its shape"
     ]
    },
    "drawing": {
     "g": "m",
     "skin": "#9C6640",
-    "garment": "south",
-    "color": "#F6EEE4",
-    "izar": "#1A6E5A",
-    "trim": "#E8C547",
+    "garment": "thobe",
+    "color": "#FFFFFF",
     "head": "ghutra",
     "pose": "hold",
     "prop": "binoculars",
@@ -793,7 +783,8 @@
     "brows": "flat",
     "fw": 0.95,
     "fh": 1.04,
-    "agal": false
+    "agal": false,
+    "beltM": "#6E4A2E"
    },
    "greet_ar": "مرحبًا ألف!",
    "greet_en": "A thousand welcomes!",
@@ -1412,16 +1403,16 @@
     "source": "south",
     "pieces": [
      {
-      "name_ar": "الإزار",
-      "name_en": "Izar",
-      "desc_ar": "قطعة تُلف على الجزء السفلي من الجسم",
-      "desc_en": "a cloth wrapped around the lower body"
+      "name_ar": "ثوب أبيض",
+      "name_en": "White thobe",
+      "desc_ar": "ثوب طويل. اعتُمد بدل الإزار والشمزي بقرار معدّ المشروع، لأن الإزار غير شائع في لباس المنطقة اليوم",
+      "desc_en": "a long robe. Chosen instead of the izar and shamzi by the project author, because the izar is not common in the region’s dress today"
      },
      {
-      "name_ar": "الشمزي",
-      "name_en": "Shamzi",
-      "desc_ar": "قميص مفتوح من الأمام",
-      "desc_en": "a shirt open at the front"
+      "name_ar": "المحزم",
+      "name_en": "Mihzam (belt)",
+      "desc_ar": "حزام يُلبس على الوسط يذكره الدليل في زي رجال المنطقة الجنوبية؛ يُرسم للأطفال بلا خنجر",
+      "desc_en": "a waist belt the guide lists in men’s dress for the Southern Region; drawn for children without a dagger"
      },
      {
       "name_ar": "غترة بيضاء",
@@ -1440,10 +1431,8 @@
    "drawing": {
     "g": "m",
     "skin": "#A86F45",
-    "garment": "south",
-    "color": "#F6EEE4",
-    "izar": "#6B1F3A",
-    "trim": "#E8934A",
+    "garment": "thobe",
+    "color": "#FFFFFF",
     "head": "ghutra",
     "pose": "hips",
     "prop": "none",
@@ -1452,7 +1441,8 @@
     "brows": "flat",
     "fw": 1.07,
     "fh": 1.0,
-    "agal": false
+    "agal": false,
+    "beltM": "#6E4A2E"
    },
    "greet_ar": "حيّاك الله في نجران!",
    "greet_en": "Welcome to Najran!",
@@ -1549,16 +1539,16 @@
     "source": "south",
     "pieces": [
      {
-      "name_ar": "الإزار",
-      "name_en": "Izar",
-      "desc_ar": "قطعة تُلف على الجزء السفلي من الجسم",
-      "desc_en": "a cloth wrapped around the lower body"
+      "name_ar": "ثوب أبيض",
+      "name_en": "White thobe",
+      "desc_ar": "ثوب طويل. اعتُمد بدل الإزار والشمزي بقرار معدّ المشروع، لأن الإزار غير شائع في لباس المنطقة اليوم",
+      "desc_en": "a long robe. Chosen instead of the izar and shamzi by the project author, because the izar is not common in the region’s dress today"
      },
      {
-      "name_ar": "الشمزي",
-      "name_en": "Shamzi",
-      "desc_ar": "قميص مفتوح من الأمام",
-      "desc_en": "a shirt open at the front"
+      "name_ar": "المحزم",
+      "name_en": "Mihzam (belt)",
+      "desc_ar": "حزام يُلبس على الوسط يذكره الدليل في زي رجال المنطقة الجنوبية؛ يُرسم للأطفال بلا خنجر",
+      "desc_en": "a waist belt the guide lists in men’s dress for the Southern Region; drawn for children without a dagger"
      },
      {
       "name_ar": "غترة بيضاء",
@@ -1577,10 +1567,8 @@
    "drawing": {
     "g": "m",
     "skin": "#9C6640",
-    "garment": "south",
+    "garment": "thobe",
     "color": "#FFFFFF",
-    "izar": "#3A4429",
-    "trim": "#F2B888",
     "head": "ghutra",
     "pose": "point",
     "prop": "seedling",
@@ -1588,7 +1576,8 @@
     "mouth": "smile",
     "fw": 0.98,
     "fh": 0.96,
-    "agal": false
+    "agal": false,
+    "beltM": "#6E4A2E"
    },
    "greet_ar": "يا مرحبا ويا هلا!",
    "greet_en": "Hello and a big welcome!",
