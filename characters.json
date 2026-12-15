@@ -220,8 +220,8 @@
    "gloss_ar": null,
    "gloss_en": null,
    "outfit": {
-    "environment_ar": "بيئة مدن الحجاز (اختيار مبدئي)",
-    "environment_en": "Hijaz city environment (preliminary choice)",
+    "environment_ar": "مدن الحجاز — المنطقة الغربية",
+    "environment_en": "Hijaz cities — Western Region",
     "source": null,
     "pieces": [
      {
@@ -231,17 +231,17 @@
       "desc_en": "a simple long robe"
      },
      {
-      "name_ar": "طاقية بيضاء",
-      "name_en": "White cap",
-      "desc_ar": "غطاء رأس صغير",
-      "desc_en": "a small head cover"
+      "name_ar": "شماغ أحمر وعقال",
+      "name_en": "Red shemagh and agal",
+      "desc_ar": "يذكر دليل «لبسنا يوم بدينا» الشماغ والعقال ضمن زي رجال المنطقة الغربية",
+      "desc_en": "the “Labisna Yom Bidayna” guide lists the shemagh and agal in men’s dress for the Western Region"
      }
     ],
     "needs_ar": [
-     "لباس الأولاد في الحجاز: الدليل الحالي لا يغطي أزياء الرجال في المنطقة الغربية"
+     "السديري: يذكره دليل «لبسنا يوم بدينا» ضمن زي رجال المنطقة الغربية، ولم يُرسم بعد لعدم وجود مرجع مصوّر للونه"
     ],
     "needs_en": [
-     "Boys’ clothing in Hijaz: the current guide does not cover men’s dress in the Western Region"
+     "Sideri: the “Labisna Yom Bidayna” guide lists it in men’s dress for the Western Region; not drawn yet because there is no illustrated reference for its colour"
     ]
    },
    "drawing": {
@@ -249,14 +249,15 @@
     "skin": "#B97A4C",
     "garment": "thobe",
     "color": "#FFFFFF",
-    "head": "qahfiya",
+    "head": "shemagh",
     "pose": "hold",
     "prop": "rose",
     "eyes": "wide",
     "mouth": "grin",
     "brows": "up",
     "fw": 1.04,
-    "fh": 1.02
+    "fh": 1.02,
+    "agal": true
    },
    "greet_ar": "يا هلا بالحبايب!",
    "greet_en": "Welcome, dear friends!",
@@ -481,10 +482,10 @@
       "desc_en": "a long robe"
      },
      {
-      "name_ar": "غترة وعقال",
-      "name_en": "Ghutrah and agal",
-      "desc_ar": "غطاء الرأس وما يثبّته",
-      "desc_en": "the head cover and what holds it in place"
+      "name_ar": "شماغ أحمر وعقال",
+      "name_en": "Red shemagh and agal",
+      "desc_ar": "يذكر الدليل الشماغ الأحمر والعقال من أغطية الرأس في المنطقة الوسطى",
+      "desc_en": "the guide lists the red shemagh (checked head cloth) and the agal (black cord ring) among head coverings in the Central Region"
      },
      {
       "name_ar": "دقلة",
@@ -507,14 +508,15 @@
     "color": "#FFFFFF",
     "over": "#3A5A40",
     "trim": "#E8934A",
-    "head": "ghutra",
+    "head": "shemagh",
     "pose": "hips",
     "prop": "dates",
     "eyes": "dot",
     "mouth": "grin",
     "brows": "up",
     "fw": 1.06,
-    "fh": 1.03
+    "fh": 1.03,
+    "agal": true
    },
    "greet_ar": "أرحب، يا هلا!",
    "greet_en": "Come on in, welcome!",
@@ -609,10 +611,10 @@
     "source": "eastern",
     "pieces": [
      {
-      "name_ar": "قحفية",
-      "name_en": "Qahfiyah",
-      "desc_ar": "طاقية قطنية بيضاء",
-      "desc_en": "a white cotton cap"
+      "name_ar": "شماغ أحمر وعقال",
+      "name_en": "Red shemagh and agal",
+      "desc_ar": "يذكر الدليل الشماغ الأحمر والغترة البيضاء من أغطية الرأس في المنطقة الشرقية",
+      "desc_en": "the guide lists the red shemagh and the white ghutrah among head coverings in the Eastern Province"
      },
      {
       "name_ar": "ثوب أبيض",
@@ -641,13 +643,14 @@
     "color": "#FFFFFF",
     "over": "#2E4A7A",
     "trim": "#E8C547",
-    "head": "qahfiya",
+    "head": "shemagh",
     "pose": "hold",
     "prop": "rod",
     "eyes": "happy",
     "mouth": "smile",
     "fw": 1.03,
-    "fh": 1.05
+    "fh": 1.05,
+    "agal": true
    },
    "greet_ar": "هلا بالربع!",
    "greet_en": "Hey, friends!",
