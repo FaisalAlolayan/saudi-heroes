@@ -763,10 +763,10 @@
       "desc_en": "a leather belt"
      },
      {
-      "name_ar": "الصمادة",
-      "name_en": "Smadah",
-      "desc_ar": "عمامة ملوّنة تُلف على الرأس",
-      "desc_en": "a colourful turban wrapped around the head"
+      "name_ar": "غترة بيضاء",
+      "name_en": "White ghutrah",
+      "desc_ar": "غطاء رأس قطني أبيض. لا يذكره الدليل للمنطقة الجنوبية؛ اعتُمد بقرار معدّ المشروع بعد ملاحظة من مراجع",
+      "desc_en": "a white cotton head cloth. The guide does not list it for the Southern Region; it was chosen by the project author after a reviewer’s note"
      }
     ],
     "needs_ar": [
@@ -785,16 +785,15 @@
     "color": "#F6EEE4",
     "izar": "#1A6E5A",
     "trim": "#E8C547",
-    "head": "smada",
-    "smada": "#E8934A",
-    "smada2": "#C0452E",
+    "head": "ghutra",
     "pose": "hold",
     "prop": "binoculars",
     "eyes": "wide",
     "mouth": "smile",
     "brows": "flat",
     "fw": 0.95,
-    "fh": 1.04
+    "fh": 1.04,
+    "agal": false
    },
    "greet_ar": "مرحبًا ألف!",
    "greet_en": "A thousand welcomes!",
@@ -1295,6 +1294,12 @@
       "name_en": "Belt",
       "desc_ar": "حزام جلدي",
       "desc_en": "a leather belt"
+     },
+     {
+      "name_ar": "غترة بيضاء",
+      "name_en": "White ghutrah",
+      "desc_ar": "غطاء رأس قطني أبيض. لا يذكره الدليل للمنطقة الجنوبية؛ اعتُمد بقرار معدّ المشروع بعد ملاحظة من مراجع",
+      "desc_en": "a white cotton head cloth. The guide does not list it for the Southern Region; it was chosen by the project author after a reviewer’s note"
      }
     ],
     "needs_ar": [
@@ -1311,14 +1316,14 @@
     "color": "#FFFFFF",
     "izar": "#2E4A7A",
     "trim": "#F2B888",
-    "head": "curly",
-    "hairColor": "#1E1B22",
+    "head": "ghutra",
     "pose": "hold",
     "prop": "rod",
     "eyes": "happy",
     "mouth": "grin",
     "fw": 1.02,
-    "fh": 1.06
+    "fh": 1.06,
+    "agal": false
    },
    "greet_ar": "حيّا بك!",
    "greet_en": "Glad you came!",
@@ -1419,10 +1424,10 @@
       "desc_en": "a shirt open at the front"
      },
      {
-      "name_ar": "الصمادة",
-      "name_en": "Smadah",
-      "desc_ar": "عمامة ملوّنة",
-      "desc_en": "a colourful turban"
+      "name_ar": "غترة بيضاء",
+      "name_en": "White ghutrah",
+      "desc_ar": "غطاء رأس قطني أبيض. لا يذكره الدليل للمنطقة الجنوبية؛ اعتُمد بقرار معدّ المشروع بعد ملاحظة من مراجع",
+      "desc_en": "a white cotton head cloth. The guide does not list it for the Southern Region; it was chosen by the project author after a reviewer’s note"
      }
     ],
     "needs_ar": [
@@ -1439,16 +1444,15 @@
     "color": "#F6EEE4",
     "izar": "#6B1F3A",
     "trim": "#E8934A",
-    "head": "smada",
-    "smada": "#1A6E5A",
-    "smada2": "#E8C547",
+    "head": "ghutra",
     "pose": "hips",
     "prop": "none",
     "eyes": "dot",
     "mouth": "grin",
     "brows": "flat",
     "fw": 1.07,
-    "fh": 1.0
+    "fh": 1.0,
+    "agal": false
    },
    "greet_ar": "حيّاك الله في نجران!",
    "greet_en": "Welcome to Najran!",
@@ -1557,10 +1561,10 @@
       "desc_en": "a shirt open at the front"
      },
      {
-      "name_ar": "الصمادة",
-      "name_en": "Smadah",
-      "desc_ar": "عمامة ملوّنة",
-      "desc_en": "a colourful turban"
+      "name_ar": "غترة بيضاء",
+      "name_en": "White ghutrah",
+      "desc_ar": "غطاء رأس قطني أبيض. لا يذكره الدليل للمنطقة الجنوبية؛ اعتُمد بقرار معدّ المشروع بعد ملاحظة من مراجع",
+      "desc_en": "a white cotton head cloth. The guide does not list it for the Southern Region; it was chosen by the project author after a reviewer’s note"
      }
     ],
     "needs_ar": [
@@ -1577,15 +1581,14 @@
     "color": "#FFFFFF",
     "izar": "#3A4429",
     "trim": "#F2B888",
-    "head": "smada",
-    "smada": "#C0452E",
-    "smada2": "#F6EEE4",
+    "head": "ghutra",
     "pose": "point",
     "prop": "seedling",
     "eyes": "happy",
     "mouth": "smile",
     "fw": 0.98,
-    "fh": 0.96
+    "fh": 0.96,
+    "agal": false
    },
    "greet_ar": "يا مرحبا ويا هلا!",
    "greet_en": "Hello and a big welcome!",
