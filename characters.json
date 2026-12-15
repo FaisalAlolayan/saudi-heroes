@@ -352,10 +352,10 @@
       "desc_en": "a simple long robe"
      },
      {
-      "name_ar": "غترة بيضاء",
-      "name_en": "White ghutrah",
-      "desc_ar": "بلا عقال",
-      "desc_en": "without an agal"
+      "name_ar": "غترة بيضاء وعقال",
+      "name_en": "White ghutrah and agal",
+      "desc_ar": "غطاء رأس أبيض يثبّته عقال أسود",
+      "desc_en": "a white head cloth held by a black agal"
      }
     ],
     "needs_ar": [
@@ -371,7 +371,7 @@
     "garment": "thobe",
     "color": "#FFFFFF",
     "head": "ghutra",
-    "agal": false,
+    "agal": true,
     "pose": "holdboth",
     "prop": "book",
     "eyes": "dot",
@@ -757,10 +757,10 @@
       "desc_en": "a waist belt the guide lists in men’s dress for the Southern Region; drawn for children without a dagger"
      },
      {
-      "name_ar": "غترة بيضاء",
-      "name_en": "White ghutrah",
-      "desc_ar": "غطاء رأس قطني أبيض. لا يذكره الدليل للمنطقة الجنوبية؛ اعتُمد بقرار معدّ المشروع بعد ملاحظة من مراجع",
-      "desc_en": "a white cotton head cloth. The guide does not list it for the Southern Region; it was chosen by the project author after a reviewer’s note"
+      "name_ar": "غترة بيضاء وعقال",
+      "name_en": "White ghutrah and agal",
+      "desc_ar": "غطاء رأس قطني أبيض يثبّته عقال أسود. لا يذكر الدليل الغترة للمنطقة الجنوبية؛ اعتُمد بقرار معدّ المشروع بعد ملاحظة من مراجع",
+      "desc_en": "a white cotton head cloth held by a black agal. The guide does not list the ghutrah for the Southern Region; it was chosen by the project author after a reviewer’s note"
      }
     ],
     "needs_ar": [
@@ -783,7 +783,7 @@
     "brows": "flat",
     "fw": 0.95,
     "fh": 1.04,
-    "agal": false,
+    "agal": true,
     "beltM": "#6E4A2E"
    },
    "greet_ar": "مرحبًا ألف!",
@@ -1287,10 +1287,10 @@
       "desc_en": "a leather belt"
      },
      {
-      "name_ar": "غترة بيضاء",
-      "name_en": "White ghutrah",
-      "desc_ar": "غطاء رأس قطني أبيض. لا يذكره الدليل للمنطقة الجنوبية؛ اعتُمد بقرار معدّ المشروع بعد ملاحظة من مراجع",
-      "desc_en": "a white cotton head cloth. The guide does not list it for the Southern Region; it was chosen by the project author after a reviewer’s note"
+      "name_ar": "غترة بيضاء وعقال",
+      "name_en": "White ghutrah and agal",
+      "desc_ar": "غطاء رأس قطني أبيض يثبّته عقال أسود. لا يذكر الدليل الغترة للمنطقة الجنوبية؛ اعتُمد بقرار معدّ المشروع بعد ملاحظة من مراجع",
+      "desc_en": "a white cotton head cloth held by a black agal. The guide does not list the ghutrah for the Southern Region; it was chosen by the project author after a reviewer’s note"
      }
     ],
     "needs_ar": [
@@ -1314,7 +1314,7 @@
     "mouth": "grin",
     "fw": 1.02,
     "fh": 1.06,
-    "agal": false
+    "agal": true
    },
    "greet_ar": "حيّا بك!",
    "greet_en": "Glad you came!",
@@ -1415,10 +1415,10 @@
       "desc_en": "a waist belt the guide lists in men’s dress for the Southern Region; drawn for children without a dagger"
      },
      {
-      "name_ar": "غترة بيضاء",
-      "name_en": "White ghutrah",
-      "desc_ar": "غطاء رأس قطني أبيض. لا يذكره الدليل للمنطقة الجنوبية؛ اعتُمد بقرار معدّ المشروع بعد ملاحظة من مراجع",
-      "desc_en": "a white cotton head cloth. The guide does not list it for the Southern Region; it was chosen by the project author after a reviewer’s note"
+      "name_ar": "غترة بيضاء وعقال",
+      "name_en": "White ghutrah and agal",
+      "desc_ar": "غطاء رأس قطني أبيض يثبّته عقال أسود. لا يذكر الدليل الغترة للمنطقة الجنوبية؛ اعتُمد بقرار معدّ المشروع بعد ملاحظة من مراجع",
+      "desc_en": "a white cotton head cloth held by a black agal. The guide does not list the ghutrah for the Southern Region; it was chosen by the project author after a reviewer’s note"
      }
     ],
     "needs_ar": [
@@ -1441,7 +1441,7 @@
     "brows": "flat",
     "fw": 1.07,
     "fh": 1.0,
-    "agal": false,
+    "agal": true,
     "beltM": "#6E4A2E"
    },
    "greet_ar": "حيّاك الله في نجران!",
@@ -1551,10 +1551,10 @@
       "desc_en": "a waist belt the guide lists in men’s dress for the Southern Region; drawn for children without a dagger"
      },
      {
-      "name_ar": "غترة بيضاء",
-      "name_en": "White ghutrah",
-      "desc_ar": "غطاء رأس قطني أبيض. لا يذكره الدليل للمنطقة الجنوبية؛ اعتُمد بقرار معدّ المشروع بعد ملاحظة من مراجع",
-      "desc_en": "a white cotton head cloth. The guide does not list it for the Southern Region; it was chosen by the project author after a reviewer’s note"
+      "name_ar": "غترة بيضاء وعقال",
+      "name_en": "White ghutrah and agal",
+      "desc_ar": "غطاء رأس قطني أبيض يثبّته عقال أسود. لا يذكر الدليل الغترة للمنطقة الجنوبية؛ اعتُمد بقرار معدّ المشروع بعد ملاحظة من مراجع",
+      "desc_en": "a white cotton head cloth held by a black agal. The guide does not list the ghutrah for the Southern Region; it was chosen by the project author after a reviewer’s note"
      }
     ],
     "needs_ar": [
@@ -1576,7 +1576,7 @@
     "mouth": "smile",
     "fw": 0.98,
     "fh": 0.96,
-    "agal": false,
+    "agal": true,
     "beltM": "#6E4A2E"
    },
    "greet_ar": "يا مرحبا ويا هلا!",
