@@ -1478,5 +1478,1485 @@ window.NS_EN = {
 ]
 ]
 ]
+},
+"eastern-f": {
+"t": "Shells of the Gulf",
+"s": [
+[
+"On a calm morning at Half Moon Bay, Lulwa went out with her mother and Hamad, holding a little bag for shells.",
+"Where should Lulwa look for shells?",
+[
+[
+"Along the line of the waves",
+"She found smooth shells polished by the waves. Her mother said: “The waves bring shells and take them away, like a postman.”"
+],
+[
+"Among the rocks",
+"She found a beautiful spiral shell between two rocks, her fingers wet and her laughter loud."
+],
+[
+"Ask Hamad where the best spot is",
+"Hamad said: “At low tide, the water pulls back and leaves shells on the sand.” She found lots there."
+]
+]
+],
+[
+"Lulwa picked up a pretty shell, then saw it move in her hand!",
+"What should Lulwa do?",
+[
+[
+"Put it straight back in the water",
+"She put it back gently, and little legs came out and walked away. Hamad said: “That’s a hermit crab. It lives in an empty shell.”"
+],
+[
+"Watch it for a moment, then put it back",
+"She set it on the wet sand and watched the little crab peek out, then put it back in the water."
+],
+[
+"Take it home",
+"Her mother said: “That’s its home. If we take it, it has no home.” Lulwa put it back and decided to collect only empty shells."
+]
+]
+],
+[
+"They went to the mangrove forest near Tarout, where trees grow in salty water.",
+"What should Lulwa discover?",
+[
+[
+"The roots poking out of the mud",
+"She saw small roots sticking out of the mud like pencils. Her mother said: “That’s how the tree breathes in the wet mud.”"
+],
+[
+"The birds among the branches",
+"She saw birds perched on the branches watching the water. Hamad said: “Mangroves are a home for birds and baby fish.”"
+],
+[
+"Ask why mangroves matter",
+"Her mother said: “They protect the shore from the waves, and baby fish grow up among their roots before heading out to sea.”"
+]
+]
+],
+[
+"They visited the old Tarout Castle, standing on a hill in the middle of the island.",
+"What should Lulwa do at the castle?",
+[
+[
+"Count its towers",
+"She walked around the castle and counted its towers. She said: “Each tower guards one side!”"
+],
+[
+"Ask how old it is",
+"The guide said: “Tarout Island is one of the oldest inhabited places in the Gulf, and the castle tells part of its story.”"
+],
+[
+"Draw it in her notebook",
+"She drew the castle with the palm trees around it, and wrote underneath: “A castle on an island.”"
+]
+]
+],
+[
+"In the evening, Hamad’s grandfather told stories about the pearl-diving days long ago.",
+"What should Lulwa ask?",
+[
+[
+"How did divers dive?",
+"Grandpa said: “The diver put a clip on his nose and tied a stone to his foot so he would sink quickly to the bottom.”"
+],
+[
+"Where are pearls found?",
+"Grandpa said: “Inside oysters. Not every oyster has a pearl. We opened many to find just one.”"
+],
+[
+"Was diving hard?",
+"Grandpa said: “Very hard, and the sailors were away for months. They were patient and sang to encourage each other.”"
+]
+]
+],
+[
+"The next day they travelled to the Al-Ahsa Oasis, where palm trees stretched on and on.",
+"What should Lulwa discover in Al-Ahsa?",
+[
+[
+"Ask how big the oasis is",
+"Her mother said: “Al-Ahsa is one of the biggest palm oases in the world, and it’s on UNESCO’s World Heritage List.”"
+],
+[
+"An old water spring",
+"She saw a spring watering the farms. She said: “The water comes out of the ground by itself?!” Her mother said: “From deep underground water.”"
+],
+[
+"The old Al-Qaisariya market",
+"She wandered through the covered market and saw bishts, perfumes and baskets. She bought a small basket for her shells."
+]
+]
+],
+[
+"They climbed Jabal Al-Qarah, with its caves and passages between the rocks.",
+"What should Lulwa notice in the caves?",
+[
+[
+"How cool the air is",
+"The air inside was cool, even though it was hot outside. She said: “The mountain has air conditioning!”"
+],
+[
+"The shapes of the rocks",
+"She saw rocks that looked like faces and animals. Her mother said: “Wind and water carved them over a long time.”"
+],
+[
+"The echo of her voice",
+"She said “Lulwa!” softly, and the cave answered: “Lulwa… Lulwa…” She laughed and covered her mouth."
+]
+]
+],
+[
+"Back at the beach, Lulwa found bags and cans among the shells.",
+"What should Lulwa do?",
+[
+[
+"Pick them up in a bag",
+"She filled a whole bag, and Hamad helped her. She said: “Shells look prettier without cans.”"
+],
+[
+"Invite the other children to help",
+"She called the other children on the beach, and it turned into a contest: who could collect the most! The beach was clean in half an hour."
+],
+[
+"Make a reminder sign",
+"She wrote on cardboard: “The sea is the shells’ home. Don’t throw anything in it.” Her mother fixed it near the umbrellas."
+]
+]
+],
+[
+"Lulwa visited the King Abdulaziz Center for World Culture, Ithra, in Dhahran, whose building looks like stacked stones.",
+"Where should Lulwa go in Ithra?",
+[
+[
+"The library",
+"She found a book about sea creatures and learned the names of shells she didn’t know."
+],
+[
+"The children’s museum",
+"She played in a corner about the sea and built a coral reef out of coloured blocks."
+],
+[
+"The art exhibition",
+"She saw an artwork made of tiny shells. She said: “Shells can become art too!”"
+]
+]
+],
+[
+"At home, Lulwa spread her shells on the table, and there were more than she needed.",
+"What should Lulwa do with her shells?",
+[
+[
+"Keep three and return the rest to the beach",
+"She chose the three prettiest and put the rest back on the sand on her next visit. She said: “The sea gave to me, and I give back.” Lulwa learned that beauty lasts when we share it."
+],
+[
+"Turn them into a piece of art",
+"She made a wave-shaped artwork and hung it in her room. Each shell reminds her of a place she visited. Lulwa learned that memories can hang on a wall."
+],
+[
+"Make a small exhibition in class",
+"She arranged the shells in a box, writing each shell’s name and place underneath. Her classmates asked her questions as if she were a marine scientist. Lulwa learned that what we collect can become a lesson for others."
+]
+]
+]
+]
+},
+"eastern-m": {
+"t": "With the Sailors",
+"s": [
+[
+"Before dawn, Hamad arrived with his uncle at the harbour in Qatif. Wooden boats rocked on the water, and Lulwa waved from the dock.",
+"What should Hamad do before sailing?",
+[
+[
+"Put on a life jacket",
+"He put on the jacket and tightened the straps. His uncle said: “A smart sailor thinks about safety first.”"
+],
+[
+"Help carry the fish traps",
+"He carried a wire fish trap. His uncle said: “The gargoor is a trap we put on the seabed. Fish go in and can’t find their way out.”"
+],
+[
+"Watch the sky and the wind",
+"He looked at the clouds and the fluttering flag. His uncle said: “A sailor reads the wind before anything else.”"
+]
+]
+],
+[
+"The boat set sail, and the shore shrank to a thin line.",
+"What should Hamad watch at sea?",
+[
+[
+"The colour of the water",
+"He noticed the water changing from green to dark blue. His uncle said: “Dark blue means the sea has got deeper.”"
+],
+[
+"The birds above the water",
+"He saw gulls circling, then diving. His uncle said: “Where the birds dive, there are usually fish.”"
+],
+[
+"The boat’s compass",
+"His uncle showed him how the needle always points north. Hamad said: “Even at sea, we don’t get lost!”"
+]
+]
+],
+[
+"Suddenly dolphins leapt beside the boat, their backs shining in the sun.",
+"What should Hamad do?",
+[
+[
+"Watch them quietly",
+"He sat quietly, and the dolphins stayed close, swimming and leaping. He felt they were playing with him."
+],
+[
+"Count them",
+"He counted five… six… seven! His uncle said: “Dolphins live in groups, like a family.”"
+],
+[
+"Throw them a fish",
+"His uncle said: “We don’t feed them. They know how to catch their own food, and ours might harm them.” Hamad put the fish back in the box."
+]
+]
+],
+[
+"Hamad saw a big grey creature swimming slowly near the seagrass.",
+"What should Hamad ask?",
+[
+[
+"What animal is that?",
+"His uncle said: “That’s a dugong. It eats seagrass, and it’s a protected animal in the Gulf.”"
+],
+[
+"Why does it swim so slowly?",
+"His uncle said: “It’s calm and heavy. It grazes on the seabed like it’s on a farm under the water.”"
+],
+[
+"How do we protect it?",
+"His uncle said: “We slow the boat near it, we don’t throw nets where it grazes, and we don’t leave plastic in the sea.”"
+]
+]
+],
+[
+"They pulled up the traps, full of fish, including some very small ones.",
+"What should Hamad do with the little fish?",
+[
+[
+"Put it back in the sea",
+"He put the little fish back. His uncle said: “They grow up and lay eggs, so there will be fish for us and our children.”"
+],
+[
+"Ask about the rules",
+"His uncle said: “Each kind has a size that’s allowed to be caught, and the small ones go back.”"
+],
+[
+"Keep one to show Lulwa",
+"He took a photo instead of keeping it, then put it back. He said: “Lulwa will love the photo… and the fish loves the sea.”"
+]
+]
+],
+[
+"They stopped near a coral reef, where the clear water showed colourful fish.",
+"What should Hamad do at the reef?",
+[
+[
+"Look through the glass box in the bottom of the boat",
+"He saw yellow and blue fish darting among the coral. His uncle said: “Coral is alive. It builds homes for fish.”"
+],
+[
+"Ask why they don’t drop the anchor here",
+"His uncle said: “An anchor breaks the coral, and it takes many years to grow back.”"
+],
+[
+"Draw the shapes of the coral",
+"He drew coral that looked like trees and some that looked like a brain. He said: “There’s a forest under the sea!”"
+]
+]
+],
+[
+"On the way back, the boat’s engine suddenly stopped.",
+"What should Hamad do?",
+[
+[
+"Stay calm in his seat",
+"He sat calmly with his jacket on while his uncle fixed the engine. His uncle said: “Your calm helps me focus.”"
+],
+[
+"Hand his uncle the tools",
+"He handed him the spanner, then the screwdriver. A few minutes later the engine started again. His uncle said: “You’re a sailor’s assistant now!”"
+],
+[
+"Suggest calling the coast guard",
+"His uncle said: “Good idea if we need it. We’ll try fixing it first, and the radio is ready.”"
+]
+]
+],
+[
+"On the shore, Hamad sat with an old sailor who had been a pearl diver in his youth.",
+"What should Hamad ask?",
+[
+[
+"What songs did you sing at sea?",
+"The sailor sang an old verse and said: “The nahham sang to cheer the sailors as they pulled the ropes.”"
+],
+[
+"How many times did you dive each day?",
+"The sailor laughed: “Many times, from morning to afternoon, holding my breath a long time on each dive.”"
+],
+[
+"What was the most beautiful pearl you found?",
+"He said: “A small pink pearl. I sold it and bought my mother a gift with the money.”"
+]
+]
+],
+[
+"They went back to the fish market, where people were buying and asking about the different fish.",
+"What should Hamad do at the market?",
+[
+[
+"Learn the names of the fish",
+"The seller pointed: “This is hamour, this is safi, and this is sha‘ri.” Hamad repeated the names until he knew them."
+],
+[
+"Help weigh the fish",
+"He put the fish on the scale and read the number out loud. The seller said: “Precise like a sailor!”"
+],
+[
+"Ask how to tell fresh fish",
+"The seller said: “Clear eyes, red gills, and it smells like the sea.”"
+]
+]
+],
+[
+"At the end of the day, Hamad sat on the dock thinking about everything he had learned, with Lulwa beside him.",
+"What should Hamad decide?",
+[
+[
+"To become a sailor who protects the sea",
+"He said: “I’ll catch what I need, put the small ones back and protect the dugongs.” His uncle smiled: “That’s the sailor of the future.” Hamad learned that the sea gives to those who respect it."
+],
+[
+"To write a book of pearl-diving tales",
+"He wrote the old sailor’s stories in a notebook, and Lulwa drew the pictures. He said: “Sea stories must never be lost.” Hamad learned that stories keep the past alive."
+],
+[
+"To organise a class trip to the harbour",
+"He suggested a trip to his teacher, and he became the guide, explaining the traps and the dolphins. Hamad learned that the best thing we learn is what we teach others."
+]
+]
+]
+]
+},
+"asir-f": {
+"t": "Colours of the Mountain",
+"s": [
+[
+"In the village of Rijal Almaa, among the tall stone houses, Maryam opened her box of paints, and Ali sat beside her watching the birds.",
+"What should Maryam paint first?",
+[
+[
+"The stone houses",
+"She painted the houses storey upon storey. Her grandma said: “They built them from the mountain’s own stones, so they look like part of it.”"
+],
+[
+"The windows trimmed with white",
+"She noticed white lines painted around the windows. She said: “It’s as if the house is smiling!”"
+],
+[
+"Visit the village museum",
+"In the museum she saw old tools and colourful clothes. She said: “Even old tools have colours!”"
+]
+]
+],
+[
+"At Grandma’s house, Grandma was painting Al-Qatt Al-Asiri on the majlis wall.",
+"What should Maryam do?",
+[
+[
+"Watch Grandma paint the triangles",
+"Grandma painted repeating lines and triangles. She said: “Al-Qatt Al-Asiri is an art made by the women of Asir, each in her own way.”"
+],
+[
+"Help colour in the spaces",
+"She coloured one triangle red, then another green. Grandma said: “Excellent. Bright colours are the soul of Al-Qatt.”"
+],
+[
+"Ask why this art is famous",
+"Grandma said: “Al-Qatt Al-Asiri has been on UNESCO’s intangible heritage list since 2017.”"
+]
+]
+],
+[
+"On the way to Tihama in Asir, Maryam saw men wearing crowns of flowers and basil on their heads.",
+"What should Maryam do?",
+[
+[
+"Ask about the crowns",
+"Her father said: “People call them the flower men. They wear crowns of fragrant plants, an old custom in the area.”"
+],
+[
+"Draw a crown in her notebook",
+"She drew the crown in yellow, green and white. She said: “That’s the most beautiful hat I’ve ever seen!”"
+],
+[
+"Make a small crown for her grandma",
+"She gathered sprigs of basil and tied them together. Grandma laughed and wore it in the majlis."
+]
+]
+],
+[
+"In Abha they visited Al-Muftaha Village, where artists work in studios.",
+"Which studio should Maryam enter?",
+[
+[
+"An artist painting mountains",
+"He showed her how to paint fog with an almost-dry brush. Maryam tried it, and soft fog appeared on her paper."
+],
+[
+"An artist making pottery",
+"She touched the wet clay and made a small, lopsided cup. The artist said: “The first cup is always lopsided!”"
+],
+[
+"A studio that teaches children",
+"She painted a small mural about Asir with other children. Each girl wrote her name in a corner."
+]
+]
+],
+[
+"They went up to Al-Soudah, one of the highest peaks in the Kingdom, with fog covering the trees.",
+"How should Maryam paint the fog?",
+[
+[
+"Leave parts of the paper white",
+"She left white patches between the trees, so it looked as if the fog was drifting through them. She said: “Empty space paints too!”"
+],
+[
+"Mix blue with white",
+"She made a soft blue-grey and swept it over the mountain. Her father said: “That’s the colour of Al-Soudah in the morning.”"
+],
+[
+"Wait for the fog to lift",
+"She waited a little, and the green juniper trees suddenly appeared. She painted both pictures: before and after the fog."
+]
+]
+],
+[
+"Rain started suddenly, and drops fell on her painting, making the colours run.",
+"What should Maryam do?",
+[
+[
+"Protect the painting under her jacket",
+"She tucked the painting under her jacket and ran to the car. Half of it was saved, and she finished it at home."
+],
+[
+"Let the rain paint with her",
+"She let the drops run, and the painting looked as if it were raining. She said: “The rain became an artist with me!”"
+],
+[
+"Start a new painting in the car",
+"From the car window she painted the drops on the glass and the mountain behind them. It was a painting she hadn’t planned, and she loved it."
+]
+]
+],
+[
+"They passed the farming terraces on the mountainside, like green staircases.",
+"What should Maryam discover?",
+[
+[
+"Why the terraces were built",
+"Her father said: “The mountain slopes, so people built stone walls to hold the soil and water so they could farm.”"
+],
+[
+"What grows on them",
+"She saw wheat and fruit bushes. Grandma said: “In Asir, wheat, sorghum and fruit are grown on the terraces.”"
+],
+[
+"Draw them with stacked lines",
+"She drew green lines one above the other, and the terraces looked like waves."
+]
+]
+],
+[
+"On Tuesday they visited the traditional Tuesday Market in Abha.",
+"What should Maryam buy at the market?",
+[
+[
+"A colourful woven basket",
+"She chose a basket with red and green stripes. She said: “It has the colours of Al-Qatt Al-Asiri!”"
+],
+[
+"Honey from the Asir mountains",
+"She tasted the honey, and the seller said: “The bees gather it from mountain flowers.” She bought a small jar for her grandma."
+],
+[
+"A new paintbrush",
+"She bought a soft brush. The seller said: “A new brush means new paintings!”"
+]
+]
+],
+[
+"Maryam’s school asked her to paint a mural that shows her region.",
+"What should she paint on the mural?",
+[
+[
+"Al-Qatt Al-Asiri patterns",
+"She painted the triangles and lines in bright colours, just as her grandma taught her."
+],
+[
+"The mountains, fog and terraces",
+"She painted Al-Soudah, the fog and the terraces, and the wall became like a window onto the mountain."
+],
+[
+"The faces of the region’s people",
+"She painted the flower men, her grandma and the market seller. She said: “A region is its people before its mountains.”"
+]
+]
+],
+[
+"The mural was finished, and it was time for the last choice.",
+"How should Maryam finish her project?",
+[
+[
+"Invite her grandma to paint the last pattern with her",
+"Grandma and granddaughter painted the last triangle together. The whole school clapped. Maryam learned that art grows when it passes from one generation to the next."
+],
+[
+"Write a sign beside it explaining Al-Qatt Al-Asiri",
+"She wrote a small sign explaining the art and its history. Visitors read it and asked about it. Maryam learned that art with words travels further."
+],
+[
+"Open a corner where children can paint",
+"She saved a corner of the wall for little ones to paint their own triangles. It filled up in a week. Maryam learned that the best art invites others to join in."
+]
+]
+]
+]
+},
+"asir-m": {
+"t": "The Birds of Asir",
+"s": [
+[
+"Early in the morning, Ali walked with his uncle into a juniper forest in the Asir mountains, binoculars around his neck, while Maryam carried her sketchbook.",
+"How should Ali begin his birdwatching?",
+[
+[
+"Stand still and listen",
+"He heard chirping from every direction. His uncle said: “A good birdwatcher hears a bird before he sees it.”"
+],
+[
+"Adjust his binoculars",
+"He turned the wheel until the branches were sharp, and saw a little sparrow cleaning its feathers."
+],
+[
+"Open his field notebook",
+"He wrote the date, the place and the weather. His uncle said: “That’s how scientists begin.”"
+]
+]
+],
+[
+"Ali saw a black-and-white bird with a long tail hopping among the juniper branches.",
+"What should Ali do?",
+[
+[
+"Ask his uncle its name",
+"His uncle whispered: “That’s the Asir magpie. It lives nowhere in the world except the Asir highlands, and it’s rare.”"
+],
+[
+"Sketch it quickly",
+"He sketched its shape and long tail before it flew away. Maryam said: “I’ll colour it in for you at home.”"
+],
+[
+"Take a photo of it",
+"He took one photo without moving. His uncle said: “One quiet photo is better than ten noisy ones.”"
+]
+]
+],
+[
+"By the mountain road sat a group of baboons, and some visitors were throwing them food.",
+"What should Ali do?",
+[
+[
+"Not feed them",
+"His uncle said: “Human food harms them, and it brings them close to the road where they can get hurt.”"
+],
+[
+"Watch their behaviour from the car",
+"He saw a big baboon watching over the group. His uncle said: “That’s their leader. He protects the little ones.”"
+],
+[
+"Kindly explain to the visitors",
+"He said to the visitors: “Excuse me, the food harms them.” A man thanked him and closed his bag."
+]
+]
+],
+[
+"They reached Al-Habala, the village hanging on the edge of a high cliff, with cable cars going down to it.",
+"What should Ali watch from up high?",
+[
+[
+"The birds of prey soaring",
+"He saw an eagle circling without flapping its wings. His uncle said: “It rides the warm air rising from the valley.”"
+],
+[
+"The village below",
+"He saw small houses on a rock ledge. His uncle said: “People used to climb down to it with ropes, and that’s where its name comes from.”"
+],
+[
+"Ride the cable car",
+"He rode the cable car with his uncle and Maryam, and saw birds flying below him, not above. He said: “I’m higher than the birds!”"
+]
+]
+],
+[
+"His uncle said: “Every birdwatcher has rules,” and took out a small card.",
+"Which rule should Ali learn first?",
+[
+[
+"Never go near nests",
+"His uncle said: “If a bird is frightened, it might leave its nest and eggs.”"
+],
+[
+"Wear calm colours",
+"Ali looked at his orange shirt and laughed: “Green next time!”"
+],
+[
+"Write down exactly what we see",
+"His uncle said: “Your notes might help scientists know how many birds there are.”"
+]
+]
+],
+[
+"Fog came down suddenly, and the binoculars couldn’t see a thing.",
+"What should Ali do?",
+[
+[
+"Rely on his ears",
+"He closed his eyes and listened, counting three different calls. He wrote in his notebook: “Fog birds.”"
+],
+[
+"Sit somewhere safe until it clears",
+"He sat with his uncle and Maryam on a rock away from the edge. Soon the fog lifted, and the birds came back."
+],
+[
+"Wipe the binocular lenses",
+"He wiped the lenses with a soft cloth, but the fog was still there. He laughed: “The problem is the air, not the lens!”"
+]
+]
+],
+[
+"In Grandma’s garden, Ali noticed sparrows looking for water on a hot day.",
+"How should Ali help the sparrows?",
+[
+[
+"Put out a shallow dish of water",
+"He put the dish in the shade and changed the water every day. The sparrows came to drink and bathe."
+],
+[
+"Plant a flowering bush",
+"He planted a bush with his grandma. She said: “Flowers attract insects, and insects feed the birds.”"
+],
+[
+"Build a wooden nest box",
+"He built a box with his uncle and hung it high in the shade. A few weeks later a pair of sparrows moved in!"
+]
+]
+],
+[
+"Ali saw a small shiny bird sipping nectar from a flower with its long beak.",
+"What should Ali do?",
+[
+[
+"Ask its name",
+"His uncle said: “That’s a sunbird. It drinks nectar like a bee, and its feathers shine in the light.”"
+],
+[
+"Count the flowers it visits",
+"He counted twelve flowers in one minute! He said: “This bird never rests!”"
+],
+[
+"Ask Maryam to paint it",
+"Maryam painted it in shiny green and blue. Ali said: “Now we have a colourful bird guide!”"
+]
+]
+],
+[
+"At night, Ali heard a strange sound from the trees: “Hoo… hoo…”",
+"What should Ali do?",
+[
+[
+"Record the sound on his phone",
+"He recorded it, and in the morning played it for his uncle. His uncle said: “That’s an owl. It hunts at night and sleeps by day.”"
+],
+[
+"Search for it with a torch",
+"His uncle said: “Bright light disturbs it, so we watch without one.” Ali switched off the torch and just listened."
+],
+[
+"Copy the sound",
+"He copied the call softly, and the owl answered! Maryam laughed: “You’re friends now!”"
+]
+]
+],
+[
+"Ali’s notebook was full of notes and drawings, and it was time to decide what to do with it.",
+"What should Ali do with his notebook?",
+[
+[
+"Join the yearly bird count",
+"He sent his notes with his uncle to a team that counts birds every year. They said: “Your notes about the magpie are important to us.” Ali learned that a child can help science."
+],
+[
+"Make an Asir bird guide with Maryam",
+"They put the drawings and names together in a colourful booklet and placed it in the school library. Ali learned that science and art make something beautiful together."
+],
+[
+"Teach his little brother to birdwatch",
+"He gave him his old binoculars and said: “Rule number one: be quiet.” The brothers sat and listened together. Ali learned that the best hobbies are the ones we share with people we love."
+]
+]
+]
+]
+},
+"tabuk-f": {
+"t": "A Night in Hisma",
+"s": [
+[
+"At sunset, Maha arrived with her father and Fahad at the Hisma desert in Tabuk, with its red sandstone mountains and a small telescope in the car.",
+"How should Maha get ready to watch the stars?",
+[
+[
+"Choose a spot far from any lights",
+"They moved away from the road and the car lights. Her father said: “The darker the sky around us, the more stars appear.”"
+],
+[
+"Wait for her eyes to get used to the dark",
+"She switched off her light and waited a few minutes. Little by little, stars she couldn’t see before appeared. She said: “The stars were hiding!”"
+],
+[
+"Open her star map",
+"She opened a paper star map and covered her torch with red cloth. Her father said: “Red light doesn’t tire your eyes at night.”"
+]
+]
+],
+[
+"A very bright light appeared in the west before any stars came out.",
+"What should Maha do?",
+[
+[
+"Ask: is that a star?",
+"Her father said: “People call it the evening star, but it’s the planet Venus. It shines because it reflects sunlight.”"
+],
+[
+"Look at it through the telescope",
+"She saw it like a small bright crescent. She said: “It has a shape like the moon!”"
+],
+[
+"Draw it in her notebook",
+"She drew a big bright dot above the mountains. She wrote: “The night’s first light.”"
+]
+]
+],
+[
+"The moon rose from behind the mountains, big and bright.",
+"What should Maha look for on the moon?",
+[
+[
+"The craters on its surface",
+"Through the telescope she saw lots of circles. Her father said: “These are craters made by rocks that hit the moon long ago.”"
+],
+[
+"The dark patches",
+"Her father said: “These are wide plains of dark rock. Long ago people thought they were seas.”"
+],
+[
+"Ask why the moon changes shape",
+"Her father said: “We see the part lit by the sun, and that changes as the moon goes around us each month.”"
+]
+]
+],
+[
+"When the moonlight faded a little, a long white cloud of stars appeared across the sky.",
+"What should Maha ask?",
+[
+[
+"What is that cloud?",
+"Her father said: “That’s the Milky Way, our galaxy. It has billions of stars, and the sun is one of them.”"
+],
+[
+"Why can’t we see it in the city?",
+"Her father said: “City lights hide it, so we come to Hisma, where the sky is dark.”"
+],
+[
+"Why is it called the Milky Way in Arabic “the straw path”?",
+"Her father laughed: “People imagined it as a road where straw fell from the harvesters’ loads.”"
+]
+]
+],
+[
+"Her father told her about a star known in Arabia since ancient times: Suhail.",
+"What should Maha want to know about Suhail?",
+[
+[
+"When does it appear?",
+"Her father said: “It appears in the south near the end of summer, and people say: when Suhail rises, the heat starts to ease.”"
+],
+[
+"Why was it important to people?",
+"Her father said: “People used it to know the seasons for farming and travel. It was like a calendar in the sky.”"
+],
+[
+"Try to find it",
+"She searched the southern sky, and her father said: “It’s not the season now, but we’ll come back at the end of summer and see it together.”"
+]
+]
+],
+[
+"The desert got cold, and Maha started to shiver.",
+"What should Maha do?",
+[
+[
+"Put on her coat and hat",
+"She put on her coat, warmed up and kept watching. Her father said: “The desert is hot by day and cold by night.”"
+],
+[
+"Sit by the fire with Fahad",
+"They sat by the fire and drank warm milk. Fahad said: “Fire and stars… the best evening ever.”"
+],
+[
+"Jump around to warm up",
+"She jumped and ran a little, then laughed: “Now I’m warm… but tired!” and put on her coat."
+]
+]
+],
+[
+"Suddenly a quick streak of light flashed across the sky and vanished.",
+"What should Maha do?",
+[
+[
+"Ask: did a star fall?",
+"Her father said: “That’s a meteor, a tiny bit of space dust burning up as it enters the air around Earth.”"
+],
+[
+"Wait for another one",
+"She waited patiently and saw two more. She wrote in her notebook: “Three meteors in one night!”"
+],
+[
+"Write down the time and direction",
+"She wrote down the time and direction. Her father said: “That’s how astronomers work: they record what they see carefully.”"
+]
+]
+],
+[
+"Fahad asked: “If we got lost in the desert, how would we find the way home?”",
+"What should Maha suggest?",
+[
+[
+"Look for the North Star",
+"She found it with her father’s help. He said: “The Arabs called it Al-Jady. It always points north.”"
+],
+[
+"Wait for the sunrise",
+"She said: “The sun rises in the east, so we’ll know the directions.” Her father said: “True, but the night is long. The stars are faster.”"
+],
+[
+"Use Fahad’s compass",
+"Fahad took out his compass. Maha said: “The compass and Al-Jady say the same thing!”"
+]
+]
+],
+[
+"Just before dawn, the sky began to lighten, and one bright star remained in the east.",
+"How should Maha say goodbye to her night?",
+[
+[
+"Watch the last star fade",
+"She watched the star until the morning light swallowed it. She said: “The stars don’t go away… the sun just covers them.”"
+],
+[
+"Draw the sunrise over Hisma",
+"She drew the red mountains and the orange sun. It was the most beautiful page in her notebook."
+],
+[
+"Write down everything she saw that night",
+"She wrote: Venus, the moon, the Milky Way, meteors, Al-Jady. She said: “One night… and a whole universe!”"
+]
+]
+],
+[
+"Maha went home with her notebook full of drawings and notes.",
+"What should Maha do with what she saw?",
+[
+[
+"Give a talk about the sky at school",
+"She showed her drawings and explained the difference between a star and a planet. Her classmates clapped, and the teacher asked: “When is our trip to Hisma?” Maha learned that the sky brings people together."
+],
+[
+"Start a monthly “sky log”",
+"She decided to watch the moon every night and draw its shape. After a month she had a moon calendar drawn by her own hand. Maha learned that patience reveals the sky’s secrets."
+],
+[
+"Plan to watch for Suhail at the end of summer",
+"She wrote on the calendar: “Our date with Suhail,” and drew a star in the south. She said: “The sky has appointments, just like home!” Maha learned that the stars teach us to wait."
+]
+]
+]
+]
+},
+"tabuk-m": {
+"t": "The Map of Wadi Al-Disah",
+"s": [
+[
+"In the city of Tabuk, Fahad opened a new notebook to draw a map of his trip, and Maha came carrying a small compass.",
+"Where should Fahad start his map?",
+[
+[
+"Tabuk Castle",
+"He drew the stone castle in the middle of the map. The guide said: “The castle is old, and it was a stop where travellers rested.”"
+],
+[
+"The Hijaz Railway station",
+"He drew the railway line passing through Tabuk. The guide said: “The train passed through here on its way to Madinah.”"
+],
+[
+"Mark north first",
+"He drew a little arrow in the corner and wrote “N”. Maha said: “Every map starts with north!”"
+]
+]
+],
+[
+"They set off for Wadi Al-Disah and saw towering sandstone cliffs with palm trees and flowing water between them.",
+"What should Fahad draw on the map?",
+[
+[
+"The stream",
+"He drew a wiggly blue line between the cliffs. His father said: “Water in the desert is treasure, so we mark it carefully.”"
+],
+[
+"The tall cliffs",
+"He drew them with lines close together. He said: “Lines close together mean the cliff is high and steep.”"
+],
+[
+"The palm trees",
+"He drew little palms along the valley. Maha said: “Where there are palms, water is close.”"
+]
+]
+],
+[
+"Fahad followed a narrow path between the rocks and found himself at a fork.",
+"How should Fahad choose his way?",
+[
+[
+"Check the compass",
+"The compass showed the car was to the south, so he took the southern path. He said: “The compass doesn’t lie!”"
+],
+[
+"Look for a landmark he knows",
+"He remembered a rock shaped like a head that he’d seen on the way, and followed it back. His father said: “Landmarks are a map in your memory.”"
+],
+[
+"Go back to the last place he knew",
+"He retraced his steps to the path he came from and found his father waiting. His father said: “Going back to what you know is a smart choice.”"
+]
+]
+],
+[
+"They sat down to rest by the water, and Fahad noticed rocks striped in red, yellow and white layers.",
+"What should Fahad do?",
+[
+[
+"Ask how the layers formed",
+"His father said: “Sand settled layer upon layer over a long time, then turned into rock.”"
+],
+[
+"Count the layers",
+"He counted seven layers, then stopped. He said: “Rock is like a book, and each layer is a page!”"
+],
+[
+"Colour the layers on the map",
+"He took out his colours and drew the rocks with their layers. Maha said: “Your map has become a painting!”"
+]
+]
+],
+[
+"Fahad noticed his water bottle was nearly empty, and it was midday.",
+"What should Fahad do?",
+[
+[
+"Drink a little and save the rest",
+"He took small sips. His father said: “In the desert we drink regularly, and we don’t wait until we’re thirsty.”"
+],
+[
+"Sit in the shade until it cools down",
+"They sat under the palms and ate dates. Fahad said: “Shade is half your water!”"
+],
+[
+"Go back to the car for more water",
+"They went back and filled their bottles. Fahad wrote on the map: “Reminder: water first!”"
+]
+]
+],
+[
+"On the way out of the valley, they met an old camel herder who knew the area well.",
+"What should Fahad ask him?",
+[
+[
+"How do you find your way without a map?",
+"The herder laughed: “The mountains are my signs, the stars guide me at night, and the camels know the way to water.”"
+],
+[
+"Could you draw me a route?",
+"The herder drew lines, a rock and a well in the sand with his stick. Fahad copied it into his map and wrote: “The herder’s map.”"
+],
+[
+"Offer him water and listen to his story",
+"The herder drank and told a story about a rainy winter long ago. Fahad said: “Some places are only kept alive in stories.”"
+]
+]
+],
+[
+"In winter they came back to Tabuk and heard that snow had fallen on Jabal Al-Lawz.",
+"What should Fahad do?",
+[
+[
+"Go and see the snow",
+"He touched cold snow for the first time and built a small snowman. He said: “Snow in Saudi Arabia? I have to draw this!”"
+],
+[
+"Ask why it snows here",
+"His father said: “Jabal Al-Lawz is one of the highest mountains in the area. In winter the air over it gets so cold that rain turns to snow.”"
+],
+[
+"Add the mountain to his map in white",
+"He drew a white peak in the north of the map. Maha said: “Now your map has every season!”"
+]
+]
+],
+[
+"In spring they drove west to the Red Sea coast near Haql.",
+"What should Fahad explore?",
+[
+[
+"The coral reefs near the shore",
+"Through the clear water he saw colourful coral and little fish. His father said: “The Red Sea is famous for its beautiful coral reefs.”"
+],
+[
+"The mountains across the gulf",
+"He saw distant mountains across the water. His father said: “This is the Gulf of Aqaba, and there are other countries on the far shore.”"
+],
+[
+"Mark the coast on the map",
+"He drew a long blue line on the west side of the map. He said: “Now I know why maps are blue on one side!”"
+]
+]
+],
+[
+"On the way home they passed through Tayma, a very old oasis in the Tabuk region.",
+"What should Fahad visit in Tayma?",
+[
+[
+"Haddaj Well",
+"He saw a huge well. The guide said: “Haddaj Well is one of the most famous old wells in Arabia. It watered the oasis for a long time.”"
+],
+[
+"The ancient wall",
+"He walked beside the remains of an ancient wall. The guide said: “It protected the oasis and its people thousands of years ago.”"
+],
+[
+"Ask the elders about the old roads",
+"An old man said: “Tayma was on the caravan route. Traders from north and south passed through it.”"
+]
+]
+],
+[
+"Fahad’s map was complete: a castle, a valley, a snowy mountain, a sea and an ancient well.",
+"What should Fahad do with his map?",
+[
+[
+"Hang it up in class",
+"His teacher hung it on the wall, and students put their fingers on the places and asked questions. Fahad learned that a map opens the door to travel for others."
+],
+[
+"Turn it into a treasure game for his friends",
+"He hid paper “treasures” at places on the map, and his friends raced to find them. Fahad learned that learning becomes play when we share it."
+],
+[
+"Start a new map of another region",
+"He wrote on a new page: “Next map: Hail.” and messaged Khalid to ask about its mountains. Fahad learned that every map is the start of a new journey."
+]
+]
+]
+]
+},
+"hail-f": {
+"t": "Between Aja and Salma",
+"s": [
+[
+"On a fresh morning, Moudhi was walking with Khalid and their father by the Aja and Salma mountains in Hail, the huge rocks shining in the sun.",
+"Where should Moudhi go?",
+[
+[
+"Climb the mountain",
+"She carefully climbed some low rocks and found ancient carvings of camels and people. Her father said: “The Hail region is famous for its rock art, and some of it is on UNESCO’s World Heritage List.”"
+],
+[
+"Go to the cave",
+"She stepped into a shady gap between the rocks, and the air was cool. She called “Moudhi!” and the echo answered three times. She laughed: “The cave knows my name!”"
+],
+[
+"Go to the Nafud sands",
+"She ran across the soft red sand to the top of a dune, then rolled down laughing. Her father said: “The Nafud is one of Arabia’s biggest deserts, and its sand is red like embers.”"
+]
+]
+],
+[
+"They sat to rest, and her father told them about Hatim Al-Tai, a man famous for his generosity, who lived in this area long ago.",
+"What should Moudhi ask about Hatim?",
+[
+[
+"Why did he become famous?",
+"Her father said: “He honoured every guest, so people started saying to a generous host: more generous than Hatim.”"
+],
+[
+"Can we be generous like him?",
+"Her father said: “Generosity isn’t only money. A smile, a helping hand, sharing your toy… it’s all generosity.”"
+],
+[
+"Share her snack with Khalid",
+"She shared her dates with Khalid and said: “I’m Hatim today!” Everyone laughed."
+]
+]
+],
+[
+"Khalid said: “Race you to that tree!” and dashed off before Moudhi had finished tying her shoe.",
+"What should Moudhi do?",
+[
+[
+"Ask to restart the race fairly",
+"She said: “Let’s start together: one… two… three!” They arrived almost together, laughing."
+],
+[
+"Run after him with all her might",
+"She ran fast and caught up with him at the tree. She said: “Even if I start late, I can still get there!”"
+],
+[
+"Walk and say: playing is better than winning",
+"She walked calmly, smiling. Khalid came back and said: “OK, a new race, and I’ll wait for you.”"
+]
+]
+],
+[
+"A strong wind blew, so Khalid took out his kite and handed Moudhi the string. Soon the wind grew stronger, and the string began to pull hard.",
+"What should Moudhi do with the string?",
+[
+[
+"Hold the string with all her strength",
+"She pulled the string hard, it snapped, and the kite flew far away. They found it caught in a bush. She said: “Strength alone isn’t enough.”"
+],
+[
+"Let out the string and wind it in slowly",
+"She let out a little string, then wound it in slowly with Khalid, and the kite landed safely. Khalid said: “We worked together… and we did it!”"
+],
+[
+"Run with the wind",
+"She ran in the same direction as the wind, the pull eased, and the kite stayed high. Khalid shouted: “Clever! The wind is your friend now!”"
+]
+]
+],
+[
+"In the city, Moudhi saw A’arif Fort on a high hill in the middle of Hail.",
+"How should Moudhi go up to the fort?",
+[
+[
+"Race Khalid up the steps",
+"She bounded up the steps, then stopped to catch her breath. Her father said: “The fort is on the hill so it can see the whole city.”"
+],
+[
+"Climb slowly, counting the steps",
+"She counted the steps as she climbed and forgot the number halfway. She laughed: “What matters is we got here!”"
+],
+[
+"Hold her father’s hand and ask about the fort",
+"Her father said: “The fort was a lookout guarding the city. From here the guards could see anyone coming.”"
+]
+]
+],
+[
+"They visited Al-Qishla Palace, a big mud building with a wide courtyard and towers.",
+"What should Moudhi do in the wide courtyard?",
+[
+[
+"Count the towers",
+"She went round the courtyard counting the towers. The guide said: “Al-Qishla is one of the biggest mud buildings in Hail.”"
+],
+[
+"Play “Taq Taqiya” with the children",
+"The children sat in a circle, and Moudhi walked round behind them with the cap, dropped it behind Khalid and ran. Everyone laughed."
+],
+[
+"Measure the courtyard in steps",
+"She walked from one end to the other, counting her steps. She said: “A courtyard big enough for a race!”"
+]
+]
+],
+[
+"While she was playing, Moudhi tripped over a small stone and hurt her ankle a little.",
+"What should Moudhi do?",
+[
+[
+"Sit down and rest",
+"She sat down, and her father put a cold pack on her ankle. Soon the pain eased. She said: “Rest is part of sport.”"
+],
+[
+"Tell her father straight away",
+"She told her father, who checked her ankle and said: “Good that you told me. A small injury gets worse if we hide it.”"
+],
+[
+"Keep playing as if nothing happened",
+"She tried to keep going, but the pain got worse. She finally sat down and said: “Next time I’ll stop right away.”"
+]
+]
+],
+[
+"The next day they visited Jubbah, where the rocks are covered with very old drawings.",
+"What should Moudhi notice in the drawings?",
+[
+[
+"People running and dancing",
+"She saw drawings of people raising their arms. She said: “Even thousands of years ago, people loved moving like me!”"
+],
+[
+"The camels and animals",
+"She counted camels and animals with long horns. The guide said: “The drawings tell us about the animals that lived here long ago.”"
+],
+[
+"Ask why they drew on the rock",
+"The guide said: “Rock lasts a long time, so it kept their stories for us until today.”"
+]
+]
+],
+[
+"Moudhi decided to organise a games day for the children in her neighbourhood.",
+"Which game should she start with?",
+[
+[
+"A sack race",
+"The children hopped in sacks, and some fell over laughing. Moudhi helped whoever fell to finish."
+],
+[
+"“Taq Taqiya”",
+"She taught the little ones the game she played at Al-Qishla. She said: “Old games never get old!”"
+],
+[
+"A game drawing Jubbah’s camels on the ground",
+"They drew camels in chalk and hopped from camel to camel. She said: “A game from the rocks to our street!”"
+]
+]
+],
+[
+"The games day was over, the children were tired and happy, and it was time for the finale.",
+"How should Moudhi end her day?",
+[
+[
+"Give everyone a medal",
+"She made paper medals and gave one to every child, even whoever came last. She said: “We all won because we played.” Moudhi learned that generosity in play makes everyone happy, just like Hatim’s generosity."
+],
+[
+"Suggest a games day every month",
+"With the children she wrote a schedule: “Hail Games Day, the first Friday of every month.” Moudhi learned that moving together brings people close and makes friends."
+],
+[
+"Tell the children the story of Hatim Al-Tai",
+"The children sat around her, and she told them about generous Hatim. A little girl said: “I want to be generous like him!” Moudhi learned that a good story passes from child to child."
+]
+]
+]
+]
+},
+"hail-m": {
+"t": "A Kite over the Nafud",
+"s": [
+[
+"At Grandpa’s house in Hail, Khalid gathered light sticks, paper and string and said: “Today we’re making the biggest kite ever!” Moudhi came to help.",
+"What shape kite should Khalid make?",
+[
+[
+"A simple diamond",
+"He tied two sticks in a cross and stretched the paper over them. Grandpa said: “Simple flies best.”"
+],
+[
+"A falcon with two wings",
+"He cut the paper into a falcon shape. Grandpa said: “The falcon is a symbol for us, but a tricky shape needs careful balance.”"
+],
+[
+"Ask Grandpa how they used to make kites",
+"Grandpa laughed: “From palm-frond ribs and old newspapers, with a tail made from my mother’s cloth!”"
+]
+]
+],
+[
+"The kite was finished, but it needed a tail.",
+"What should Khalid use for the tail?",
+[
+[
+"Coloured cloth",
+"He tied on coloured strips. Grandpa said: “The tail keeps the kite balanced so it doesn’t spin.”"
+],
+[
+"Rolled paper",
+"He made a paper tail, but it was too light. He added small knots, and it got a little heavier."
+],
+[
+"Try it without a tail",
+"The kite spun in the air and fell. Khalid laughed: “Got it! The tail isn’t just decoration.”"
+]
+]
+],
+[
+"They went out to the edge of the Nafud, its red sands stretching far away.",
+"How should Khalid choose where to launch?",
+[
+[
+"Stand on a high dune",
+"On top of the dune the wind was stronger, and the kite rose fast. He said: “Higher is closer to the wind!”"
+],
+[
+"Toss some sand to see which way the wind blows",
+"He tossed a handful of sand, and it blew south. He turned his back to the wind and launched the kite."
+],
+[
+"Keep away from the bushes",
+"He chose an open spot with no trees. Grandpa said: “Trees love to catch kites!”"
+]
+]
+],
+[
+"Khalid noticed that the wind had drawn wavy lines on the sand.",
+"What should Khalid do?",
+[
+[
+"Ask how the lines formed",
+"Grandpa said: “The wind rolls the grains of sand, making little ripples, and big dunes too.”"
+],
+[
+"Draw them in his notebook",
+"He drew the lines and said: “I’ll paint them on my next kite’s tail!”"
+],
+[
+"Walk on them and watch the wind erase his footprints",
+"He walked on the sand, and soon his footprints disappeared. He said: “The wind cleans the desert every day!”"
+]
+]
+],
+[
+"Suddenly the horizon turned brown, and a dusty wind came closer.",
+"What should Khalid do?",
+[
+[
+"Bring the kite down straight away",
+"He wound the string in quickly and calmly, and the kite landed before the dust arrived. Grandpa said: “A smart pilot knows when to land.”"
+],
+[
+"Drop the kite and run to the car",
+"He ran to the car, and the kite blew away. After the storm they found it caught in a bush, a little torn. He said: “Kites can be fixed… what matters is that I’m OK.”"
+],
+[
+"Ask Moudhi to help wind it in",
+"They wound the string together, the kite came down fast, and they ran to the car laughing."
+]
+]
+],
+[
+"The family visited Jubbah, and Khalid saw old drawings of big camels on the rocks.",
+"What should Khalid take from the drawings?",
+[
+[
+"An idea to draw a camel on his kite",
+"He drew a camel on a new kite. He said: “Jubbah’s camel will fly in the sky!”"
+],
+[
+"A photo of the drawings, without touching them",
+"He photographed them from a distance. The guide said: “Well done. Touching the drawings wears them away over time.”"
+],
+[
+"A question for the guide about how old they are",
+"The guide said: “Some are thousands of years old, which is why Hail’s rock art is on UNESCO’s list.”"
+]
+]
+],
+[
+"Khalid flew his new kite, and it got stuck in a tall acacia tree.",
+"What should Khalid do?",
+[
+[
+"Ask Grandpa for help",
+"Grandpa brought a long stick and gently shook the branch, and the kite came down unharmed. He said: “The tree took its turn and gave it back!”"
+],
+[
+"Let out the string and wiggle it gently",
+"He moved the string left and right, and the kite came free. Moudhi said: “Being calm works with trees, just like the wind!”"
+],
+[
+"Climb the tree",
+"Grandpa said: “No, acacias have thorns, and the branch might break.” Khalid stopped, and they got it down together with a stick."
+]
+]
+],
+[
+"They went up the hill of A’arif Fort, where the wind was steady.",
+"What should Khalid do up there?",
+[
+[
+"Fly the kite over the city",
+"The kite soared, and he saw Hail’s houses below it. He said: “My kite sees the city like the fort’s guards did!”"
+],
+[
+"Ask about the fort’s history",
+"Grandpa said: “It was a lookout tower, and the wind up here carried the guards’ voices far away.”"
+],
+[
+"Draw the city from above",
+"He drew the houses and roads as if looking down from the kite. He said: “This is the first map I’ve drawn from the sky!”"
+]
+]
+],
+[
+"In the neighbourhood, Khalid saw a little boy crying because his kite had torn.",
+"What should Khalid do?",
+[
+[
+"Give him his own kite",
+"He gave him the camel kite. The boy smiled and ran off with it. Grandpa said: “That’s the generosity of Hail’s people, like Hatim Al-Tai.”"
+],
+[
+"Fix the boy’s kite with him",
+"They sat gluing the paper and tying the sticks. The kite flew again, and the boy became his friend."
+],
+[
+"Teach him how to make one",
+"They made a small kite step by step. The boy said: “Now I can make one myself!”"
+]
+]
+],
+[
+"Grandpa suggested the neighbourhood children get together for a small kite festival.",
+"What should Khalid do at the festival?",
+[
+[
+"Teach the children to make kites",
+"The children sat around him, and each one made a kite. The sky filled with colour. Khalid learned that a skill grows when we teach it to others."
+],
+[
+"Fly one big kite with every child’s name on it",
+"The children wrote their names on one big kite and lifted it together. Khalid learned that teamwork lifts our dreams higher."
+],
+[
+"Give a prize to the best kite made by someone else",
+"He chose the kite of the little boy he had helped, and gave him the prize. Khalid learned that someone else’s joy flies higher than any kite."
+]
+]
+]
+]
 }
 };
