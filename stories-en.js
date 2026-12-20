@@ -2593,7 +2593,7 @@ window.NS_EN = {
 "t": "Between Aja and Salma",
 "s": [
 [
-"On a fresh morning, Moudhi was walking with Khalid and their father by the Aja and Salma mountains in Hail, the huge rocks shining in the sun.",
+"On a fresh morning, Moudhi was walking with Khalid and her father by the Aja and Salma mountains in Hail, the huge rocks shining in the sun.",
 "Where should Moudhi go?",
 [
 [
@@ -3515,7 +3515,7 @@ window.NS_EN = {
 ]
 },
 "jazan-m": {
-"t": "Yahya Between the Sea and the Mountain",
+"t": "Between the Sea and the Mountain",
 "s": [
 [
 "Before dawn, Yahya climbed into a small boat on the Jazan coast with his fisherman grandfather, while Aisha carried water for them.",
@@ -4064,6 +4064,746 @@ window.NS_EN = {
 [
 "Decide to become an engineer who protects heritage",
 "He wrote in his notebook: “I will become an engineer and protect Najran’s mud houses.” Omar learned that the past needs someone to build its future."
+]
+]
+]
+]
+},
+"bahah-f": {
+"t": "Flowers of Al-Baha",
+"s": [
+[
+"On a foggy morning, Saitah walked into the Raghadan Forest in Al-Baha with her mother and Saeed, holding a sketchbook and colours.",
+"What should Saitah look for first?",
+[
+[
+"Wildflowers among the rocks",
+"She found a small yellow flower hiding between two rocks. She said: “A little flower needs a patient eye!”"
+],
+[
+"The big juniper trees",
+"She touched a wide juniper trunk. Her mother said: “Juniper is one of the best-known trees of the southern mountains, and it lives for a very long time.”"
+],
+[
+"The fog between the trees",
+"She watched the fog drift through the branches like a white river. She said: “I’ll draw the fog first!”"
+]
+]
+],
+[
+"Saitah saw a very beautiful purple flower and wanted to keep it.",
+"How should Saitah keep the flower?",
+[
+[
+"Draw it instead of picking it",
+"She sat for a long time drawing its petals. Her mother said: “Now the flower is in your notebook and still in its place.”"
+],
+[
+"Take a photo of it",
+"She photographed it up close, and a drop of dew showed on its leaf. She said: “The photo even kept the dew!”"
+],
+[
+"Pick it",
+"Her mother said: “If every visitor picked a flower, there would be nothing left for the bees.” Saitah left it and drew it instead."
+]
+]
+],
+[
+"Saitah heard buzzing and saw lots of bees flying among the flowers.",
+"What should Saitah do?",
+[
+[
+"Watch them quietly from a distance",
+"She watched a bee move from flower to flower. Her mother said: “Bees make honey from flower nectar, and they help the flowers make seeds too.”"
+],
+[
+"Ask about Al-Baha honey",
+"Her mother said: “Al-Baha’s mountains are famous for honey, because they have so many kinds of flowers.”"
+],
+[
+"Draw a bee on a flower",
+"She drew a yellow bee with black stripes. Saeed said: “The bee is the real painter. It visits every colour!”"
+]
+]
+],
+[
+"They went to the historic village of Dhee Ain, built of stone on a white mountain.",
+"What should Saitah draw at Dhee Ain?",
+[
+[
+"The stone houses on the white mountain",
+"She drew the grey houses on the white rock. She said: “It’s as if the village is sitting on a cloud!”"
+],
+[
+"The spring at the bottom of the village",
+"She saw water flowing from an old spring. Her mother said: “The village takes its name from this spring, and its water waters the farms.”"
+],
+[
+"The stone paths between the houses",
+"She drew the winding stone steps. She said: “The path here climbs like a staircase!”"
+]
+]
+],
+[
+"Below the village, she saw green farms with banana trees and basil.",
+"What should Saitah discover on the farms?",
+[
+[
+"The big banana leaves",
+"She stood under a banana leaf bigger than she was. She laughed: “It’s a natural umbrella!”"
+],
+[
+"The smell of basil",
+"She brushed the basil and its scent spread. Her mother said: “Basil has grown here for a long time, and people make crowns from it.”"
+],
+[
+"The water channel between the farms",
+"She followed the channel from the spring to the farms. She said: “The water runs like a thread, tying the village to the farm.”"
+]
+]
+],
+[
+"As they went down the stone path, a light rain began, and the stones got slippery.",
+"What should Saitah do?",
+[
+[
+"Walk slowly holding her mother’s hand",
+"She went down step by step. Her mother said: “Going slowly on wet stone is brave.”"
+],
+[
+"Protect her sketchbook inside her bag",
+"She put the sketchbook in her bag and closed it. She said: “My drawings are too precious to get wet!”"
+],
+[
+"Wait under a tree until it stops",
+"They waited under a big tree. The rain stopped, and a rainbow appeared over the valley."
+]
+]
+],
+[
+"On the mountainside, Saitah saw green farming terraces.",
+"How should Saitah draw the terraces?",
+[
+[
+"With green stacked lines",
+"She drew green lines stacked one above another. Her mother said: “Our grandparents built the terraces with stones to keep the soil and water in place.”"
+],
+[
+"With a different colour for each terrace",
+"She coloured one terrace green and another yellow for wheat. She said: “Every terrace is a small farm!”"
+],
+[
+"From above, like a map",
+"She drew them as a bird would see them, and they looked like a giant fingerprint on the mountain."
+]
+]
+],
+[
+"On the way back, the car drove along a mountain road with lots of tunnels.",
+"What should Saitah do on the road?",
+[
+[
+"Count the tunnels",
+"She counted the tunnels one by one. Her father said: “This road climbs from Tihama up to the mountains, and the tunnels make it shorter.”"
+],
+[
+"Draw the winding road",
+"She drew a line twisting around the mountain. She said: “The road is like a ribbon wrapped around the mountain!”"
+],
+[
+"Watch the trees change with the height",
+"She noticed more trees the higher they went. Her mother said: “The mountains are cooler and rainier, so forests grow.”"
+]
+]
+],
+[
+"At home, Saitah opened her sketchbook and found it full of flowers, villages and terraces.",
+"How should Saitah arrange her drawings?",
+[
+[
+"By colour",
+"She grouped the yellow flowers, then the purple, then the white. The book became a rainbow."
+],
+[
+"By place",
+"She put the forest first, then Dhee Ain, then the road. The book became a whole journey."
+],
+[
+"Write each flower’s name next to it",
+"She asked her grandma the names and wrote them down. Grandma said: “That’s science and art in one book.”"
+]
+]
+],
+[
+"It was time for Saitah to decide what to do with her flower book.",
+"What should Saitah do with her book?",
+[
+[
+"Turn it into a guide to Al-Baha’s flowers",
+"She photographed the drawings, put them together in a small booklet and placed it in the school library. Saitah learned that drawing can teach others."
+],
+[
+"Give a drawing to each person in her family",
+"She chose a flower for each person that matched them, and everyone laughed as they compared. Saitah learned that a hand-drawn gift is never forgotten."
+],
+[
+"Paint a big picture of the forest and hang it in class",
+"She painted the forest, the fog and the bees in one big picture. Her classmates said: “It’s like we’re in Raghadan!” Saitah learned that a painting can take people to places they’ve never been."
+]
+]
+]
+]
+},
+"bahah-m": {
+"t": "Saeed’s Juniper",
+"s": [
+[
+"On tree-planting day at school in Al-Baha, Saeed stood with his classmates while Saitah held her sketchbook, with small seedlings in front of them.",
+"Which seedling should Saeed choose?",
+[
+[
+"A juniper seedling",
+"He chose juniper. The teacher said: “Juniper is the mountain tree. It likes the cold and lives a long time.”"
+],
+[
+"A wild olive seedling",
+"He chose wild olive. The teacher said: “Wild olive is tough against dry weather and grows on Al-Baha’s slopes.”"
+],
+[
+"Ask which suits the place best",
+"The teacher said: “In this cool spot, juniper is the best fit.” Saeed said: “Juniper it is!”"
+]
+]
+],
+[
+"Saeed started digging a hole for his seedling.",
+"How should Saeed dig?",
+[
+[
+"A hole a little deeper than the roots",
+"He measured the roots with his hand and dug a bit deeper. The teacher said: “Roots need room to spread.”"
+],
+[
+"Mix the soil with compost",
+"He added compost to the soil. The teacher said: “That’s like the tree’s first meal.”"
+],
+[
+"A small hole, quickly",
+"He dug a small hole, and the roots didn’t fit. He laughed and dug again: “The tree deserves more time!”"
+]
+]
+],
+[
+"Saeed planted the seedling, and it was time to water.",
+"How should Saeed water his seedling?",
+[
+[
+"Water slowly at the roots",
+"He poured the water slowly until the soil soaked it up. The teacher said: “Slow watering reaches deep down.”"
+],
+[
+"Make a little basin around it",
+"He made a round basin of soil, so the water stayed around the seedling and didn’t run off."
+],
+[
+"Cover the soil with dry leaves",
+"He spread dry leaves around the seedling. The teacher said: “They keep the soil damp and turn into compost over time.”"
+]
+]
+],
+[
+"The teacher told them about the Saudi Green Initiative, which aims to plant billions of trees across the Kingdom.",
+"What should Saeed ask?",
+[
+[
+"Why do we need so many trees?",
+"The teacher said: “Trees cool the air, protect the soil and are a home for birds and animals.”"
+],
+[
+"Is my tree part of the initiative?",
+"The teacher said: “Every tree we plant and look after is a small step towards that big goal.”"
+],
+[
+"How many trees can we plant?",
+"The teacher said: “If every student plants a tree each year, our school will become a little forest!”"
+]
+]
+],
+[
+"At the weekend, Saeed walked with his father in an Al-Baha forest and saw a huge juniper tree.",
+"What should Saeed do by the big tree?",
+[
+[
+"Try to hug it",
+"He stretched his arms around the trunk but couldn’t reach. His father laughed: “We’d need three children to hug it!”"
+],
+[
+"Ask how old it is",
+"His father said: “Big junipers can live for hundreds of years. This one may have seen our great-great-grandparents.”"
+],
+[
+"Sit in its shade",
+"He sat in its cool shade. He said: “My little tree will be like this one day!”"
+]
+]
+],
+[
+"A week later, Saeed found that goats had nibbled the tips of some of the seedlings at school.",
+"What should Saeed do?",
+[
+[
+"Suggest a small fence around the seedlings",
+"The students and teacher made a wire fence. The teacher said: “Protecting a young tree matters as much as planting it.”"
+],
+[
+"Talk politely with the goats’ owner",
+"The goats’ owner said: “I didn’t notice. I’ll tie them up further away.” Saeed thanked him."
+],
+[
+"Plant new seedlings in place of the eaten ones",
+"He planted new seedlings and said: “For every eaten tree, we’ll plant two!”"
+]
+]
+],
+[
+"In autumn, Saeed collected seeds from the trees with his grandfather.",
+"What should Saeed do with the seeds?",
+[
+[
+"Dry them and store them in jars",
+"He dried them in the shade and put them in labelled jars. Grandpa said: “This is a seed library.”"
+],
+[
+"Plant them in small cups",
+"He planted them in cups and put them by the window. A few weeks later, tiny green leaves appeared."
+],
+[
+"Hand them out to the neighbours",
+"He gave each neighbour a little bag and said: “Plant them, and let’s make the neighbourhood green!”"
+]
+]
+],
+[
+"On a forest trip, Saeed saw a family about to light a barbecue fire among the trees.",
+"What should Saeed do?",
+[
+[
+"Tell his father so he can talk to them",
+"His father spoke to them kindly, and they moved to the barbecue area. Saeed said: “A forest can burn from one spark!”"
+],
+[
+"Point them to the instruction sign",
+"He pointed to a sign saying: “Barbecues in designated areas only.” They thanked him and moved."
+],
+[
+"Move away and tell the forest ranger",
+"He told the ranger, who came and explained the rules to the family. The ranger said to Saeed: “You’re a little forest guardian.”"
+]
+]
+],
+[
+"Saeed visited a big nursery where thousands of seedlings are grown before being moved to the mountains.",
+"What should Saeed learn at the nursery?",
+[
+[
+"How the seedlings are sorted by age",
+"He saw rows from the smallest to the biggest. The engineer said: “We move them when they’re strong enough for the mountain.”"
+],
+[
+"How thousands of seedlings are watered",
+"He saw pipes dripping water onto every seedling. He said: “Every seedling gets its own drop!”"
+],
+[
+"Help move some seedlings",
+"He carefully carried a tray of seedlings. The engineer said: “Steady hands! You’d make a good tree farmer!”"
+]
+]
+],
+[
+"Months passed, and the juniper seedling grew new branches.",
+"How should Saeed end his story with his tree?",
+[
+[
+"Hang a sign naming it “Saeed’s Juniper”",
+"He made a small wooden sign, and Saitah drew a flower on it. Every student who passed said hello to the tree. Saeed learned that a tree becomes a friend when we look after it."
+],
+[
+"Start a “Tree Club” at school",
+"The club grew to twenty members, planting a tree every month. Saeed learned that a small idea grows just like a tree."
+],
+[
+"Promise himself to plant a tree every year",
+"He wrote in his notebook: “A tree every year, until I grow up.” His father worked it out: “That’s a little forest in your name!” Saeed learned that good change starts with a small promise."
+]
+]
+]
+]
+},
+"jouf-f": {
+"t": "The Al-Jouf Kitchen",
+"s": [
+[
+"On an autumn morning in Al-Jouf, Al-Jazi walked into her grandma’s kitchen. On the table was a basket of olives that Naif had just picked.",
+"How should Al-Jazi begin?",
+[
+[
+"Wash the olives",
+"She washed the olives in cold water. Grandma said: “Cooking starts with cleanliness.”"
+],
+[
+"Sort the green olives from the black ones",
+"She sorted the olives. Grandma said: “Green ones are picked early, and black ones ripen longer on the tree.”"
+],
+[
+"Ask Grandma what they’re cooking today",
+"Grandma smiled: “Today we bake bread with olive oil and prepare a meal for guests.”"
+]
+]
+],
+[
+"Grandma said: “We need fresh oil, so let’s go to the olive press.”",
+"What should Al-Jazi watch at the press?",
+[
+[
+"The olives being crushed",
+"She watched the olives get crushed into a paste. The worker said: “We get the oil out of the paste.”"
+],
+[
+"The golden oil pouring out",
+"She saw green-gold oil pouring into the container. She said: “Its colour is like sunlight on the trees!”"
+],
+[
+"Taste the new oil on bread",
+"She dipped a piece of bread in the oil. It tasted a little strong. Grandma said: “Fresh oil has a slight peppery bite.”"
+]
+]
+],
+[
+"They came home, and Grandma started kneading bread.",
+"How should Al-Jazi help with the bread?",
+[
+[
+"Knead the dough with her hands",
+"She kneaded until the dough was smooth. Grandma said: “Dough loves a patient hand.”"
+],
+[
+"Brush the loaves with olive oil",
+"She brushed the loaves with the fresh oil, and they shone. She said: “It’s like they’re wearing Eid clothes!”"
+],
+[
+"Sprinkle sesame seeds on top",
+"She sprinkled sesame with her fingers. Grandma said: “Decoration and flavour at the same time.”"
+]
+]
+],
+[
+"While watching the oven, Al-Jazi got caught up chatting, and one loaf burned.",
+"What should Al-Jazi do?",
+[
+[
+"Own up, laugh and bake another",
+"She said: “It’s my fault, I got distracted!” Grandma laughed: “Every baker has burned a loaf one day.”"
+],
+[
+"Set a timer for the next loaves",
+"She set a timer on the phone. The next loaves came out perfectly golden."
+],
+[
+"Cut off the burnt part and use the rest",
+"She cut off the burnt edge and made crunchy pieces from the rest. Grandma said: “We don’t waste a blessing.”"
+]
+]
+],
+[
+"In the afternoon, Al-Jazi visited Marid Castle in Dumat Al-Jandal with her father.",
+"What should Al-Jazi explore at the castle?",
+[
+[
+"The tall stone walls",
+"She touched the big stones. Her father said: “Marid Castle is one of the oldest castles in Arabia.”"
+],
+[
+"The view from the top",
+"From the castle she saw the old houses, palm trees and olive groves. She said: “All of Al-Jouf is under my eyes!”"
+],
+[
+"Ask how people cooked in the castle",
+"Her father said: “They cooked over firewood and baked in a clay oven, like your grandma sometimes does.”"
+]
+]
+],
+[
+"After the castle, they passed the old market near the historic town of Dumat Al-Jandal.",
+"What should Al-Jazi buy for the kitchen?",
+[
+[
+"Dates from Al-Jouf’s farms",
+"She bought dates to serve with coffee. The seller said: “Al-Jouf is the land of olives and palms together.”"
+],
+[
+"Spices for the guests’ dish",
+"She smelled cumin, turmeric and cardamom. She chose cardamom and said: “For the coffee and the cooking!”"
+],
+[
+"A small clay dish",
+"She chose a brown dish. She said: “I’ll put the olives in it on the table.”"
+]
+]
+],
+[
+"Grandma said: “Guests are coming tonight, and we need a main dish.”",
+"What should Al-Jazi suggest cooking?",
+[
+[
+"Jareesh with chicken",
+"She soaked the cracked wheat and cooked it with Grandma until it was soft. Grandma said: “Jareesh is a dish people in Arabia have known for a long time.”"
+],
+[
+"A salad with olive oil and lemon",
+"She chopped vegetables and poured Al-Jouf oil on top. Grandma said: “Good oil is enough. It doesn’t need much else.”"
+],
+[
+"Ask Grandma about a dish from the old days",
+"Grandma told her about a dish her mother used to cook in winter, and they cooked it together. She said: “Every dish has a story.”"
+]
+]
+],
+[
+"The guests arrived, and it was time to serve coffee.",
+"How should Al-Jazi serve the coffee?",
+[
+[
+"Start with the oldest guest",
+"She offered the cup with her right hand to the oldest guest. He smiled and said: “A girl with good manners!”"
+],
+[
+"Serve dates with the coffee",
+"She put the dates in the clay dish next to the olives. A guest said: “Dates and olives… Al-Jouf hospitality!”"
+],
+[
+"Ask Grandma to serve with her",
+"They served together: Grandma poured and Al-Jazi carried the cups. Grandma said: “Hospitality is a family job.”"
+]
+]
+],
+[
+"One of the guests asked: “Who’s the cook tonight?” and Grandma pointed to Al-Jazi.",
+"What should Al-Jazi say?",
+[
+[
+"“Grandma and me, together”",
+"Grandma smiled, and the guest said: “Good cooking comes from two pairs of hands!”"
+],
+[
+"Explain how she made the bread with Al-Jouf oil",
+"She told them about the olive press, the dough and the burnt loaf, and everyone laughed."
+],
+[
+"Ask the guests about the dishes from their regions",
+"Each guest told her about a dish from their region. Al-Jazi wrote down the names to try them."
+]
+]
+],
+[
+"The evening ended, and Al-Jazi sat thinking about what she had learned in the kitchen.",
+"What should Al-Jazi do with what she learned?",
+[
+[
+"Write “Grandma’s Recipe Book”",
+"She wrote every recipe the way Grandma said it, along with its story. Grandma said: “Now my recipes won’t be lost.” Al-Jazi learned that cooking is a family’s memory."
+],
+[
+"Cook the regional dishes she heard about",
+"Every week she cooked a dish from a different region and told its story. She said: “The kitchen is a journey across the Kingdom!” Al-Jazi learned that food introduces us to people."
+],
+[
+"Run an “Al-Jouf Bread” stall at the school fair",
+"She baked loaves with oil and sesame, sold them at the school fair and gave the money to the library. Al-Jazi learned that what we make with our own hands can help others."
+]
+]
+]
+]
+},
+"jouf-m": {
+"t": "Olive Season",
+"s": [
+[
+"In autumn, olive-picking season arrived in Al-Jouf. Naif went out to the farm with his father, while Al-Jazi waited for the olives in the kitchen.",
+"How should Naif start picking?",
+[
+[
+"Spread a net under the tree",
+"He spread a wide net, so the olives fell onto it instead of the dirt. His father said: “That’s how we gather quickly and cleanly.”"
+],
+[
+"Pick by hand from the low branches",
+"He picked the olives gently. His father said: “Picking by hand keeps the olives from getting bruised.”"
+],
+[
+"Use a little comb on the branches",
+"He combed the branches, and the olives fell like rain. He laughed: “The tree is brushing its hair!”"
+]
+]
+],
+[
+"The crates filled up, and his father said: “Now we sort.”",
+"How should Naif sort the olives?",
+[
+[
+"Green in one crate, black in another",
+"His father said: “The green ones are for pickling, and the riper black ones give more oil.”"
+],
+[
+"Remove the leaves and twigs",
+"He cleaned the leaves out of the crates. His father said: “Clean oil starts with a clean crate.”"
+],
+[
+"Set aside the bruised olives",
+"He took out the bruised olives. His father said: “We’ll use these today and not mix them with the good ones.”"
+]
+]
+],
+[
+"Naif carried the crates to the olive press with his father.",
+"What should Naif learn at the press?",
+[
+[
+"Why olives are pressed soon after picking",
+"The worker said: “The fresher the olives, the better the oil.”"
+],
+[
+"How many olives make a bottle of oil?",
+"The worker laughed: “Lots and lots! Whole crates give just a few bottles.” Naif said: “Every drop is precious!”"
+],
+[
+"What happens to the leftovers?",
+"The worker said: “We use the leftovers as fertiliser or fuel, so nothing is wasted.”"
+]
+]
+],
+[
+"Naif went back to the farm and found drip-irrigation pipes under the trees.",
+"What should Naif do about the pipes?",
+[
+[
+"Check that they all drip",
+"He found a blocked pipe and cleaned it. His father said: “A tree without water for a week suffers a lot.”"
+],
+[
+"Ask why they use drip irrigation",
+"His father said: “In Al-Jouf we save water, and drip irrigation gives each tree only what it needs.”"
+],
+[
+"Count the trees in the row",
+"He counted thirty trees in one row. He said: “If every tree gives two crates… how many crates is that?!” and worked it out with his father."
+]
+]
+],
+[
+"One winter night, the news said the temperature would drop sharply.",
+"How should Naif protect the young saplings?",
+[
+[
+"Cover them with light sheets",
+"He covered the saplings before sunset. In the morning the ground was white with frost, and the saplings were fine."
+],
+[
+"Water them in the evening",
+"His father said: “Damp soil holds warmth better than dry soil.” Naif watered them before night."
+],
+[
+"Ask his father if the big trees are in danger",
+"His father said: “Big olive trees are tough and can handle the cold. The little ones need our care.”"
+]
+]
+],
+[
+"On the way they passed the Rajajil Columns near Sakaka, tall stones that have stood for a very long time.",
+"What should Naif do at the columns?",
+[
+[
+"Count the columns in one group",
+"He counted the columns standing up and the ones leaning over. His father said: “Scientists are still studying why people set them up long ago.”"
+],
+[
+"Compare his height with a column",
+"He stood next to a column, and it was much taller than him. He said: “How did they lift it without a crane?!”"
+],
+[
+"Imagine a story about the columns",
+"He said: “Maybe they gathered here to celebrate the harvest!” His father smiled: “A lovely idea, and scientists are looking for the answer.”"
+]
+]
+],
+[
+"At the weekend, Naif visited the lake at Dumat Al-Jandal with his family.",
+"What should Naif notice at the lake?",
+[
+[
+"The birds around the water",
+"He saw birds standing on the shore. His father said: “Some migrating birds stop here to rest.”"
+],
+[
+"The colour of water in the middle of the desert",
+"He said: “Blue water in the middle of the sand?!” His father said: “Water is a great blessing in the desert, and that’s why we look after it.”"
+],
+[
+"Ask where the lake’s water came from",
+"His father said: “A lot of water collected here and became a lake that people visit.”"
+]
+]
+],
+[
+"Grandpa gave Naif a small olive sapling and said: “Plant it, and help it grow.”",
+"Where should Naif plant his sapling?",
+[
+[
+"On the farm next to Grandpa’s tree",
+"He planted it next to a big tree Grandpa had planted long ago. Grandpa said: “The big one will teach the little one.”"
+],
+[
+"In the garden at home",
+"He planted it in the garden to see it every day. His mother said: “In a few years, we’ll press our own oil from home!”"
+],
+[
+"In the schoolyard",
+"He planted it with his classmates, and they made a sign: “Our Class Olive Tree”. The teacher said: “A tree that teaches us patience every day.”"
+]
+]
+],
+[
+"Naif went to the Al-Jouf Olive Festival, where farmers show their oil and olives.",
+"What should Naif do at the festival?",
+[
+[
+"Taste oils from different farms",
+"He tasted five kinds and found that each oil tasted different. He said: “Oil is like people. Each one has its own personality!”"
+],
+[
+"Help his father show the farm’s oil",
+"He arranged the bottles and explained to visitors how the olives are picked. A visitor said: “A young farmer who knows everything!”"
+],
+[
+"Watch the best-oil competition",
+"He watched the judges smelling and tasting carefully. He said: “One day, our oil will win!”"
+]
+]
+],
+[
+"The season was over, and the bottles were lined up in the storeroom.",
+"What should Naif do with the first bottle of his season?",
+[
+[
+"Give it to his grandfather",
+"He gave it to Grandpa, who held it up to the light and said: “This is my grandson’s oil.” His eyes filled with happy tears. Naif learned that a season’s hard work becomes joy when we give it to the one who taught us."
+],
+[
+"Give it to Al-Jazi to cook with",
+"Al-Jazi baked bread with Naif’s oil, and the whole family ate. He said: “From the farm to the kitchen to the table!” Naif learned that teamwork makes food taste better."
+],
+[
+"Donate it to a charity market",
+"The charity market sold the bottle, and the money went to a family in need. Naif learned that the land’s goodness is complete when it reaches others."
 ]
 ]
 ]
