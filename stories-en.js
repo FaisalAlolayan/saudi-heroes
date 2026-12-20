@@ -2958,5 +2958,1115 @@ window.NS_EN = {
 ]
 ]
 ]
+},
+"northern-f": {
+"t": "Tales of the Zubaydah Road",
+"s": [
+[
+"On a winter night in Arar, the little ones sat around Al-Anoud while rain tapped the window and Abdulrahman wrote the weather in his notebook.",
+"Which book should Al-Anoud read to the little ones?",
+[
+[
+"A story about a desert caravan",
+"She read in a different voice for every character, and the little ones laughed when she imitated the camel."
+],
+[
+"A book about wild animals",
+"She stopped at every picture and asked: “Who knows this animal?” and they shouted out the names."
+],
+[
+"Ask Grandma to choose",
+"Grandma said: “Tonight I’ll tell the story, and you’ll learn.” And she began a tale about an old road that passes through their region."
+]
+]
+],
+[
+"Grandma told them about the Zubaydah Road, the old route pilgrims took from Iraq to Makkah.",
+"What should Al-Anoud ask?",
+[
+[
+"Why is it called the Zubaydah Road?",
+"Grandma said: “It’s named after Zubaydah, wife of the caliph Harun al-Rashid. She ordered wells and pools to be built along the road so travellers could drink.”"
+],
+[
+"How long did the journey take?",
+"Grandma said: “Many long weeks by camel, resting at stations along the way.”"
+],
+[
+"Does the road pass through our region?",
+"Grandma said: “Yes, and near Rafha there are remains of its stations and old pools.” Al-Anoud said: “We have to visit!”"
+]
+]
+],
+[
+"At the weekend they went to the Zubala pools near Rafha.",
+"What should Al-Anoud do at the pools?",
+[
+[
+"Read the information sign out loud",
+"She read to the family that the pools were built to collect rainwater for travellers. The little ones clapped: “Al-Anoud is a guide now!”"
+],
+[
+"Look at the shape of the pool",
+"She saw a wide pool built of stone, with steps going down to the bottom. She said: “They built it so people could reach the water even when it was low!”"
+],
+[
+"Imagine a caravan that has just arrived",
+"She closed her eyes and told the little ones about a tired caravan drinking and resting. Everyone went quiet, as if they could hear the camels."
+]
+]
+],
+[
+"After the rain, a nearby meadow turned green and filled with little flowers.",
+"How should Al-Anoud spend her time in the meadow?",
+[
+[
+"Read under a tree",
+"She sat under a lote tree and read a poem about spring. The little ones came and sat to listen."
+],
+[
+"Write down the names of the flowers",
+"She asked Grandma the names of the flowers and wrote them in her notebook: lavender, chamomile…"
+],
+[
+"Play “Who can find a yellow flower?” with the little ones",
+"The little ones ran around looking, and she reminded them: “We look, but we don’t pick.”"
+]
+]
+],
+[
+"Grandma said: “After thunder and rain comes truffle season. Let’s look for some.”",
+"What should Al-Anoud do?",
+[
+[
+"Look for cracked ground",
+"She found a small crack, and Grandma dug gently with her, and a truffle appeared. She said: “The ground hides presents!”"
+],
+[
+"Tell the little ones a story about truffles",
+"She made up a story about a little truffle scared of thunder, and the little ones laughed and joined the search."
+],
+[
+"Help clean what they gathered",
+"She washed the truffles and cleaned off the sand. Grandma said: “Truffles need patience, even when cleaning them!”"
+]
+]
+],
+[
+"Her teacher asked Al-Anoud to read a story to the whole school at morning assembly, and she felt shy.",
+"How should Al-Anoud prepare?",
+[
+[
+"Practise in front of her family",
+"She read the story three times to her family, and each time her voice got clearer."
+],
+[
+"Take a deep breath before starting",
+"She stood up, breathed slowly and began. After the first line, she forgot her shyness."
+],
+[
+"Ask Abdulrahman to stand beside her",
+"He stood beside her and read the first line, then she carried on. She said: “A friend gives you courage.”"
+]
+]
+],
+[
+"Al-Anoud asked her grandfather: “How did Arar grow?” and he told her about the Tapline road.",
+"What should Al-Anoud want to know?",
+[
+[
+"What is the Tapline?",
+"Grandpa said: “An old pipeline that carried oil across the north, with a long road beside it.”"
+],
+[
+"How did towns grow around it?",
+"Grandpa said: “Stations were built along the line, people settled around them, and towns like Arar, Turaif and Rafha grew.”"
+],
+[
+"Record Grandpa’s story",
+"She recorded Grandpa’s voice on her phone. She said: “I’ll share it with the little ones in my voice and yours.”"
+]
+]
+],
+[
+"Al-Anoud visited the public library in Arar.",
+"What should Al-Anoud do at the library?",
+[
+[
+"Borrow a book about the history of the north",
+"She found a book with pictures of the Zubaydah Road and said: “These are the pools we visited!”"
+],
+[
+"Join the children’s story hour",
+"The librarian asked her to read a story, and she did, and the children clapped."
+],
+[
+"Ask how the books are arranged",
+"The librarian explained that every subject has a number. Al-Anoud said: “A library is like a map!”"
+]
+]
+],
+[
+"Her teacher suggested that Al-Anoud record an audio story for the kindergarten children.",
+"Which story should she record?",
+[
+[
+"The tale of the Zubaydah Road as Grandma told it",
+"She recorded the story and added the sound of camel footsteps by tapping on the table."
+],
+[
+"The story of the scared little truffle",
+"She recorded the story she had made up, laughing as she imitated the thunder."
+],
+[
+"A story she writes with the little ones",
+"Each child suggested one sentence, and it became a funny story about a flying camel! She recorded it just as it was."
+]
+]
+],
+[
+"Al-Anoud now had lots of stories gathered from her grandma, her grandpa and her trips.",
+"What should Al-Anoud do with the stories?",
+[
+[
+"Start a weekly “Story Night”",
+"The little ones began gathering at her house every Thursday, and she read to them aloud. Al-Anoud learned that a warm voice turns a book into a friend."
+],
+[
+"Write a little book about the Zubaydah Road for children",
+"She wrote the tale in simple words, and Abdulrahman drew the pools and caravans. The library put it in the children’s corner. Al-Anoud learned that her region’s history deserves to be told."
+],
+[
+"Give Grandma and Grandpa’s recordings to the family",
+"She put the recordings into one file called “Our Home’s Tales”. Everyone listened at Eid. Al-Anoud learned that the voices of our elders are a treasure money can’t buy."
+]
+]
+]
+]
+},
+"northern-m": {
+"t": "The Weather Notebook",
+"s": [
+[
+"On a cold winter morning in Arar, Abdulrahman went out into the yard with his weather notebook, while Al-Anoud wrapped herself in a wool shawl.",
+"What should Abdulrahman record first?",
+[
+[
+"The temperature from the thermometer",
+"He read the thermometer: only three degrees! He wrote the number and said: “The north is cold in winter.”"
+],
+[
+"The shape of the clouds",
+"He saw thin, high clouds like feathers. His father said: “Those are high clouds. They usually don’t bring rain.”"
+],
+[
+"The wind direction",
+"He looked at a little flag he had made himself, and saw it pointing south. He wrote: “The wind is from the north.”"
+]
+]
+],
+[
+"Abdulrahman found a thin white layer on the car windscreen.",
+"What should Abdulrahman do?",
+[
+[
+"Ask: is this snow?",
+"His father said: “That’s frost. It forms when the air gets very cold at night and the dew freezes.”"
+],
+[
+"Draw the frost patterns",
+"He saw shapes like leaves. He drew them quickly before they melted in the sun."
+],
+[
+"Record when it melts",
+"He wrote: “The sun came up… and after half an hour the frost melted.” He said: “The sun is stronger than the cold!”"
+]
+]
+],
+[
+"In the evening, thick dark clouds gathered.",
+"How should Abdulrahman get ready for the rain?",
+[
+[
+"Make a rain gauge from a bottle",
+"He cut a bottle and taped a ruler to it. In the morning he read the number and wrote: “It rained one finger deep!”"
+],
+[
+"Count the seconds between lightning and thunder",
+"He counted ten seconds. His father said: “The fewer the seconds, the closer the storm.”"
+],
+[
+"Go inside and watch from the window",
+"He sat at the window with Al-Anoud. She said: “Safety first, and the notebook won’t blow away!”"
+]
+]
+],
+[
+"A few days later, a strong wind blew in, full of dust.",
+"What should Abdulrahman do?",
+[
+[
+"Close the windows and record from inside",
+"He closed the windows and noticed the sky had turned orange. He wrote: “Dust storm, low visibility.”"
+],
+[
+"Ask where the dust comes from",
+"His father said: “Strong winds lift fine sand from the desert and carry it a long way.”"
+],
+[
+"Put on a mask and go out briefly",
+"His mother said: “No need to go out now. Dust is bad for your chest.” He stayed in and drew the storm from the window."
+]
+]
+],
+[
+"He went with Al-Anoud to the Zubala pools and found them full of rainwater.",
+"What should Abdulrahman notice?",
+[
+[
+"How the pool collects rainwater",
+"He saw small channels leading water into the pool. He said: “They understood the weather and got ready for the rain!”"
+],
+[
+"Estimate how deep the water is",
+"He saw the water covering the first two steps. He wrote: “The rain has been generous this year.”"
+],
+[
+"Ask Al-Anoud about the pools’ history",
+"Al-Anoud said: “They were built on the Zubaydah Road so pilgrims could drink.” He said: “Weather and history are one story!”"
+]
+]
+],
+[
+"Two weeks after the rain, the meadow turned green.",
+"How should Abdulrahman record the change?",
+[
+[
+"Photograph the same spot every week",
+"He took a photo from the same rock every week and saw the land change from brown to green."
+],
+[
+"Count the flowers in a small square",
+"He marked out a square with string and counted the flowers in it. He said: “Scientists count like this too.”"
+],
+[
+"Ask Grandpa about springs long ago",
+"Grandpa said: “The meadow used to turn green like this, and we went out walking after the rain.”"
+]
+]
+],
+[
+"On a clear night, Grandma said: “A clear sky in winter means a very cold night.”",
+"What should Abdulrahman do?",
+[
+[
+"Test Grandma’s saying with the thermometer",
+"He measured the temperature at night and at dawn and found it had dropped a lot. He said: “Grandma is a weather scientist!”"
+],
+[
+"Ask why a clear night gets colder",
+"His father said: “Clouds are like a blanket that keeps the warmth in. Without them, the warmth escapes into the sky.”"
+],
+[
+"Cover his mother’s little plant",
+"He put a light cover over the plant. In the morning it was fine, while the water in the bucket had frozen."
+]
+]
+],
+[
+"Abdulrahman’s class visited a nearby weather station.",
+"What should Abdulrahman learn at the station?",
+[
+[
+"How they measure wind speed",
+"He saw small cups spinning on a pole. The engineer said: “The faster they spin, the stronger the wind.”"
+],
+[
+"How they forecast the weather",
+"The engineer said: “We gather lots of readings from different stations and compare them to see what will happen.”"
+],
+[
+"Show his notebook to the engineer",
+"The engineer flipped through the notebook and said: “Careful notes! You’re a young weather observer.”"
+]
+]
+],
+[
+"The teacher organised a contest: “Who can forecast tomorrow’s weather?”",
+"How should Abdulrahman make his forecast?",
+[
+[
+"Look at the evening clouds",
+"He saw low clouds coming from the west. He said: “Tomorrow will be cloudy and might rain.” And in the morning it rained!"
+],
+[
+"Compare with the past days’ readings",
+"He noticed in his notebook that the temperature was dropping every day. He said: “Tomorrow will be colder.” And he was right."
+],
+[
+"Ask Grandpa how they used to forecast",
+"Grandpa said: “We watched the lightning, the wind and the stars.” Abdulrahman tried it, got it a little wrong, and Grandpa laughed."
+]
+]
+],
+[
+"After months of recording, the weather notebook was full.",
+"What should Abdulrahman do with his notebook?",
+[
+[
+"Turn it into a chart of the winter",
+"He drew a line rising and falling with the temperature and hung it in class. Students read the winter like a story. Abdulrahman learned that numbers tell stories."
+],
+[
+"Start a weather report on the school radio",
+"Every morning he gave a short report: “It’s cold today, wear your coats!” Abdulrahman learned that a small piece of information can protect people."
+],
+[
+"Write a book about “Northern Weather” with Al-Anoud",
+"Al-Anoud wrote the stories, and he wrote the numbers and drew the charts. It became a book of science and story. Abdulrahman learned that science and stories complete each other."
+]
+]
+]
+]
+},
+"jazan-f": {
+"t": "A Trip to Farasan",
+"s": [
+[
+"At Jazan port, Aisha boarded the ferry to the Farasan Islands with her mother and Yahya. The sea was clear blue.",
+"What should Aisha do on the ferry?",
+[
+[
+"Stand at the rail and watch the sea",
+"She saw flying fish leaping over the waves. She shouted: “The fish are flying!”"
+],
+[
+"Ask how many islands Farasan has",
+"Her mother said: “Farasan is a group of many islands. The biggest is the one we’re going to.”"
+],
+[
+"Put on her hat and drink water",
+"Her mother said: “The sun at sea is strong.” Aisha put on her hat, had a drink and sat in the shade."
+]
+]
+],
+[
+"They arrived in Farasan and walked along the beach near the mangrove trees.",
+"What should Aisha discover on the beach?",
+[
+[
+"The little crabs among the roots",
+"She saw crabs waving one big claw. Yahya said: “That’s a fiddler crab. It waves to say: this is my home!”"
+],
+[
+"The birds on the mangrove branches",
+"She saw white birds with long legs. Her mother said: “Mangroves protect birds and baby fish.”"
+],
+[
+"The shells on the sand",
+"She collected only empty shells and put back any shell with something living inside."
+]
+]
+],
+[
+"In the evening, the guide told them that sea turtles lay their eggs on some of Farasan’s beaches.",
+"How should Aisha behave on the turtle beach?",
+[
+[
+"Switch off her torch",
+"The guide said: “Light confuses the baby turtles, so they walk away from the sea.” Aisha switched off her torch at once."
+],
+[
+"Keep away from the nesting spots",
+"She walked on the wet sand near the water, far from the nests. The guide said: “That’s how we protect the eggs.”"
+],
+[
+"Ask how many eggs a turtle lays",
+"The guide said: “Dozens of eggs each time, but only a few babies reach the sea and grow up.”"
+]
+]
+],
+[
+"Their visit was during the Hareed Festival, when hareed fish come close to Farasan’s shores in their season each year.",
+"What should Aisha do at the festival?",
+[
+[
+"Watch the fishermen gather the fish",
+"She saw the fishermen wade into the water together with nets while people sang on the shore. She said: “Fishing and celebrating at the same time!”"
+],
+[
+"Ask about the hareed fish",
+"The guide said: “Hareed is a colourful fish called a parrotfish, because its mouth looks like a parrot’s beak.”"
+],
+[
+"Join the traditional dance",
+"She clapped along with the women and learned a new step. Her mother laughed: “You’re a Farasan girl now!”"
+]
+]
+],
+[
+"The guide said: “Gazelles live on the Farasan islands, and they are protected.”",
+"How should Aisha see the gazelles?",
+[
+[
+"From afar with binoculars",
+"She saw a little gazelle eating from a bush. She said: “If we went closer, it would run away!”"
+],
+[
+"Follow its tracks in the sand",
+"She saw small heart-shaped tracks. Yahya said: “Those are gazelle tracks!”"
+],
+[
+"Ask why they are protected",
+"The guide said: “Because there are only a few, and Farasan is one of the few places they live.”"
+]
+]
+],
+[
+"After a short swim, Aisha felt a slight sting on her arm.",
+"What should Aisha do?",
+[
+[
+"Tell her mother right away",
+"Her mother looked and said: “A little jellyfish sting.” She rinsed the arm with seawater, and the pain eased."
+],
+[
+"Get out of the water and sit in the shade",
+"She sat in the shade and realised the sun can burn skin too. She put on sunscreen before going back."
+],
+[
+"Ask the guide about jellyfish",
+"The guide said: “Jellyfish don’t mean harm, but we keep away from them and don’t touch them, even on the beach.”"
+]
+]
+],
+[
+"They visited the old Al-Rifai House in Farasan, its walls decorated with fine plaster carvings.",
+"What should Aisha notice in the house?",
+[
+[
+"The carvings on the walls",
+"She saw flowers and geometric shapes carved in plaster. She said: “The wall looks like lace!”"
+],
+[
+"Ask who built the house",
+"The guide said: “A pearl merchant built it. Farasan was famous for the pearl trade long ago.”"
+],
+[
+"Draw one of the patterns",
+"She drew a star pattern in her notebook. Her mother said: “That would look lovely on a cushion!”"
+]
+]
+],
+[
+"On the beach, Aisha found a beautiful piece of coral.",
+"What should she do with the coral?",
+[
+[
+"Leave it on the beach",
+"She photographed it and left it where it was. The guide said: “Coral is part of the sea, and we are its guests.”"
+],
+[
+"Ask if she’s allowed to take it",
+"The guide said: “No, taking coral isn’t allowed, because it protects the shores and builds homes for fish.”"
+],
+[
+"Draw it in her notebook",
+"She drew its branches like a little tree and wrote: “The sea’s tree.”"
+]
+]
+],
+[
+"On the last day, Aisha put on a snorkelling mask to look underwater near the shore with her mother.",
+"What should Aisha look at underwater?",
+[
+[
+"The colourful fish",
+"She saw yellow and blue fish darting between the coral. When she came up she said: “Under the sea is a colourful market!”"
+],
+[
+"The seagrass",
+"She saw grass swaying in the water. Her mother said: “These are the grazing fields of turtles and dugongs.”"
+],
+[
+"Stay close to her mother and watch everything",
+"She held her mother’s hand and saw a small turtle swimming slowly away. It was the best moment of the trip."
+]
+]
+],
+[
+"Aisha returned to Jazan with her notebook full of what she had seen.",
+"What should Aisha do with what she learned?",
+[
+[
+"Make a poster to protect the turtles",
+"She drew a turtle and wrote: “Turn off the light, and keep away from the nest.” The school hung it in the corridor. Aisha learned that a small message can protect a life."
+],
+[
+"Tell her class about the Hareed Festival",
+"She imitated the fishermen and the songs and showed her drawings. Her classmates said: “We want to go to Farasan!” Aisha learned that her region’s beauty deserves to be shared."
+],
+[
+"Start a notebook about sea creatures",
+"On each page she wrote about a creature she had seen: the crab, the gazelle, the hareed and the turtle. She said: “This is my first book about the sea.” Aisha learned that small observations make a great scientist."
+]
+]
+]
+]
+},
+"jazan-m": {
+"t": "Yahya Between the Sea and the Mountain",
+"s": [
+[
+"Before dawn, Yahya climbed into a small boat on the Jazan coast with his fisherman grandfather, while Aisha carried water for them.",
+"How should Yahya help his grandfather?",
+[
+[
+"Get the net ready",
+"He patiently untangled the net. Grandpa said: “A tidy net catches more.”"
+],
+[
+"Carry the bait",
+"He carried the bait in a small bucket. Grandpa said: “Fish know fresh food!”"
+],
+[
+"Ask when the best time to fish is",
+"Grandpa said: “Dawn, when the sea is calm and the fish are looking for food.”"
+]
+]
+],
+[
+"The boat moved away from the shore, and Grandpa cast the net into the water.",
+"What should Yahya do while they wait?",
+[
+[
+"Watch the birds over the sea",
+"He saw birds diving. Grandpa said: “Where the birds dive, the fish are.”"
+],
+[
+"Ask Grandpa about his younger days",
+"Grandpa said: “We sailed wooden boats with no engine, relying on the sail and the wind.”"
+],
+[
+"Sing a sailors’ song with Grandpa",
+"Grandpa sang an old verse, and Yahya repeated it. Grandpa said: “Singing makes the work feel lighter.”"
+]
+]
+],
+[
+"They pulled up the net, full of fish, with some small ones among them.",
+"What should Yahya do with the small fish?",
+[
+[
+"Put it back in the sea",
+"He put the small fish back. Grandpa said: “We let them grow, so the sea stays generous with us.”"
+],
+[
+"Ask why they put them back",
+"Grandpa said: “A small fish hasn’t laid its eggs yet. If we take it today, there will be fewer fish tomorrow.”"
+],
+[
+"Count the big fish and sort them",
+"He sorted the fish by kind in the box. Grandpa said: “You’re a fisherman and an organiser!”"
+]
+]
+],
+[
+"The boat passed a mangrove forest on the coast.",
+"What should Yahya ask?",
+[
+[
+"Why do fishermen love mangroves?",
+"Grandpa said: “Mangroves are a nursery for baby fish. They grow up among the roots, then head out to sea.”"
+],
+[
+"How do trees live in salty water?",
+"Grandpa said: “Mangroves are patient trees. They get rid of salt through their leaves.”"
+],
+[
+"Can we plant mangroves?",
+"Grandpa said: “Yes, and there are campaigns to plant them along the coasts to protect the sea.”"
+]
+]
+],
+[
+"They went back to the fish market in Jazan, and the selling began.",
+"How should Yahya help at the market?",
+[
+[
+"Call out to sell the fish",
+"He called out loudly: “Fresh fish from dawn!” People laughed and bought."
+],
+[
+"Clean up after selling",
+"He washed the table and collected the rubbish. Grandpa said: “A clean stall brings customers.”"
+],
+[
+"Give a fish to a neighbour in need",
+"He chose a big fish and gave it to an elderly neighbour. Grandpa smiled and said nothing, but his eyes were proud."
+]
+]
+],
+[
+"In summer, his father took him to a mango farm in Jazan.",
+"What should Yahya do on the farm?",
+[
+[
+"Pick a ripe mango",
+"He felt a fruit and found it slightly soft. The farmer said: “That one’s ripe. Jazan’s hot weather suits mangoes.”"
+],
+[
+"Taste the different kinds",
+"He tasted three kinds. He said: “One is sweet, one is a bit sour, and one is like honey!”"
+],
+[
+"Ask how the trees are watered",
+"The farmer said: “With drip irrigation, drop by drop at the roots, so no water is wasted.”"
+]
+]
+],
+[
+"They went up into the Fayfa mountains, with their green terraces and coffee farms.",
+"What should Yahya discover in Fayfa?",
+[
+[
+"A coffee tree",
+"He saw red berries on the tree. The farmer said: “This is Khawlani coffee, and growing it is on UNESCO’s intangible heritage list.”"
+],
+[
+"The farming terraces",
+"He saw stone walls holding the soil. His father said: “The mountain people built terraces so they could farm the slopes.”"
+],
+[
+"The winding mountain road",
+"He looked out of the window at the deep valley. He said: “From the sea to the mountain in one day!”"
+]
+]
+],
+[
+"Yahya helped the farmer pick the red coffee berries.",
+"How should Yahya pick the coffee?",
+[
+[
+"Pick only the red berries",
+"The farmer said: “The red ones are ripe. We leave the green ones to ripen.” Yahya started picking carefully."
+],
+[
+"Ask what happens after picking",
+"The farmer said: “We dry them in the sun, then peel them, then they’re roasted.”"
+],
+[
+"Pick fast to fill the basket",
+"He filled the basket quickly, but it had lots of green berries. The farmer said kindly: “Speed is nice, but care is nicer.”"
+]
+]
+],
+[
+"Yahya came home, and his grandmother said: “Today we’ll cook mughash with your fish.”",
+"How should Yahya help his grandma?",
+[
+[
+"Wash the fish",
+"He washed the fish well. Grandma said: “Cleanliness is the first step of cooking.”"
+],
+[
+"Ask about the stone pot",
+"Grandma said: “Mughash is cooked in a stone pot, so it stays hot for a long time.”"
+],
+[
+"Serve the food to the family",
+"He carried the pot carefully and set it in the middle of the meal. Grandpa said: “This comes from your catch and your hard work.”"
+]
+]
+],
+[
+"At the end of summer, Yahya thought about everything he had learned between the sea and the mountain.",
+"What should Yahya choose?",
+[
+[
+"To plant mangrove seedlings with his grandfather",
+"He planted small seedlings on the coast. Grandpa said: “In a few years, fish will grow up here for your grandchildren.” Yahya learned that whoever protects the sea protects his livelihood."
+],
+[
+"To make a booklet called “Jazan from the Sea to the Mountain”",
+"He wrote about fishing, mangoes and coffee, and Aisha drew the pictures. Yahya learned that his region is small on the map, but big in its riches."
+],
+[
+"To teach his little brother the fishing rule",
+"He told his brother: “The little ones go back to the sea.” His brother repeated it, laughing. Yahya learned that wisdom passes from grandfather to grandson, then to the youngest."
+]
+]
+]
+]
+},
+"najran-f": {
+"t": "The Little Teacher of Najran",
+"s": [
+[
+"In the courtyard of a tall mud house in Najran, the little ones sat around Fatimah, who had a small board and chalk, while Omar built something out of mud in the corner.",
+"What should Fatimah teach the little ones first?",
+[
+[
+"Letters using things around them",
+"She wrote “n” and said: “N like nakhla (palm) and Najran!” The little ones started looking for things that begin with N."
+],
+[
+"Numbers with dates",
+"She laid out dates and counted with them: “One, two, three…” then said: “Whoever counts right gets to eat!”"
+],
+[
+"The names of colours from the mud house",
+"She pointed to the brown mud, the white windows and the blue sky. The little ones learned the colours while playing."
+]
+]
+],
+[
+"Grandma said: “Tomorrow we’ll visit Al-Ukhdood, a very old city near our home.”",
+"How should Fatimah explain Al-Ukhdood to the little ones?",
+[
+[
+"Read them the information sign",
+"She read that Al-Ukhdood is an ancient city with remains of houses and an old wall. She said: “That means people lived here a long, long time ago!”"
+],
+[
+"Show them the ancient writing on the stones",
+"She pointed to strange carved letters. The guide said: “This is the Musnad script. It was used in southern Arabia long ago.”"
+],
+[
+"Play “Who can find the biggest stone?” with them",
+"They found a huge stone, and the guide said: “Even the stones have a story, but we don’t move them.”"
+]
+]
+],
+[
+"On the way, her father told them about Hima, where carvings and drawings cover the rocks around ancient wells.",
+"What should Fatimah want to know?",
+[
+[
+"Why did people draw around the wells?",
+"Her father said: “Caravans stopped at the wells to drink, and travellers drew pictures and wrote their names.”"
+],
+[
+"Is Hima famous?",
+"Her father said: “The Hima Cultural Area is on UNESCO’s World Heritage List.”"
+],
+[
+"What did they draw?",
+"Her father said: “Camels, ibexes, hunters, and writing in different scripts.” Fatimah drew a camel on her board to show the little ones."
+]
+]
+],
+[
+"The next day, the little ones got restless and didn’t want a lesson.",
+"What should Fatimah do?",
+[
+[
+"Turn the lesson into a game",
+"She drew squares on the ground, with a letter in each one. The little ones hopped from square to square, saying the letters."
+],
+[
+"Give them a short break",
+"They played a little and drank some water, then came back full of energy. She said: “Even the teacher needs a break!”"
+],
+[
+"Ask them: what would you like to learn?",
+"One child said: “Camels!” So she taught them camel words: hump, hoof, caravan. Everyone laughed and learned."
+]
+]
+],
+[
+"They visited the Najran Valley after the rain, with water running between the farms.",
+"What should Fatimah teach the little ones by the valley?",
+[
+[
+"Why we don’t go near running water",
+"She said: “Valley water is strong even when it looks shallow. We watch it from far away.” The little ones stood on high ground."
+],
+[
+"The names of the plants by the valley",
+"She pointed to the palms and citrus trees. She said: “The valley waters the farms, and the farms feed us.”"
+],
+[
+"The story of the big dam",
+"She said: “Najran has a big dam that holds back the valley’s water, so there’s enough for people and farms.”"
+]
+]
+],
+[
+"In the traditional market, Fatimah saw handicrafts: baskets, pottery and leatherwork.",
+"How should Fatimah use the market in her lesson?",
+[
+[
+"Teach the little ones to count baskets",
+"They counted the hanging baskets: “Fifteen!” The seller said: “Right! And here’s one as a gift for the teacher.”"
+],
+[
+"Ask the craftswoman how she makes a basket",
+"The craftswoman showed them how palm leaves are braided. The little ones tried, laughing at their crooked braids."
+],
+[
+"Buy little notebooks for the children",
+"She bought simple notebooks and wrote each child’s name on one. She said: “Now you’re official students!”"
+]
+]
+],
+[
+"After the rain, Fatimah noticed a small crack in an old mud wall in the neighbourhood.",
+"What should Fatimah do?",
+[
+[
+"Tell Omar and his builder grandfather",
+"Grandpa came, looked and said: “Mud needs repairs after rain. We’ll fix it before the crack grows.”"
+],
+[
+"Warn the little ones not to play near it",
+"She drew a chalk line and said: “Nobody crosses this line until it’s fixed.”"
+],
+[
+"Turn it into a lesson about mud houses",
+"She explained that mud houses stay cool in summer and warm in winter, but they need care."
+]
+]
+],
+[
+"Fatimah decided to make the little ones a learning game out of simple things.",
+"Which game should she make?",
+[
+[
+"Letter cards made of cardboard",
+"She cut out cards and wrote letters on them, drawing something from Najran beside each one."
+],
+[
+"A counting game with date stones",
+"She collected date stones in tins, with a number on each tin. The little ones put in the right number."
+],
+[
+"A big map of Najran on the ground",
+"She drew the valley, Al-Ukhdood and the market in chalk. The little ones walked over it, naming the places."
+]
+]
+],
+[
+"At the end of the week, the families came to see what the little ones had learned.",
+"How should Fatimah show what they learned?",
+[
+[
+"Each child reads a letter and a word",
+"Each child stood up and proudly said their letter and word. The families clapped and clapped."
+],
+[
+"The little ones sing a numbers song",
+"They sang from one to ten, holding up their fingers. Grandma laughed until she cried."
+],
+[
+"The little ones tell about the trip to Al-Ukhdood",
+"Each child told one sentence about the trip, and it became a whole story. One father said: “They learned history while playing!”"
+]
+]
+],
+[
+"Her father asked her: “What do you want to do after all this?”",
+"What should Fatimah choose?",
+[
+[
+"Keep running her “courtyard school” every summer",
+"She wrote on the board: “The Courtyard School, open every summer.” Fatimah learned that teaching starts at home, and that little ones learn from those they love."
+],
+[
+"Teach her friends how to teach their siblings",
+"She gathered her friends and showed them her games. Now the neighbourhood had five little teachers. Fatimah learned that a good idea grows when we share it."
+],
+[
+"Write down her dream: to become a teacher",
+"She wrote in her notebook: “I will become a teacher and teach Najran’s children their letters and their history.” Fatimah learned that a dream starts with a small step in a home’s courtyard."
+]
+]
+]
+]
+},
+"najran-m": {
+"t": "The Tall Mud House",
+"s": [
+[
+"In Najran, Omar stood with his grandfather, a builder, in front of a tall mud house several storeys high, while Fatimah taught the little ones in the courtyard nearby.",
+"What should Omar ask his grandfather first?",
+[
+[
+"How did you build such a tall house from mud?",
+"Grandpa said: “We build layer upon layer, and each layer dries before the next one goes on top, so the wall gets strong.”"
+],
+[
+"Why is the wall wider at the bottom?",
+"Grandpa said: “Because the bottom carries everything above it, so we make it wide and thinner as we go up.”"
+],
+[
+"Why are the windows small?",
+"Grandpa said: “Small windows let in light and air, and keep out the sun’s heat.”"
+]
+]
+],
+[
+"Grandpa said: “Today you learn to mix mud,” and brought soil, water and straw.",
+"How should Omar mix the mud?",
+[
+[
+"Add the straw to the mud",
+"He mixed the straw into the mud with his feet. Grandpa said: “Straw holds the mud together so it doesn’t crack quickly.”"
+],
+[
+"Add the water a little at a time",
+"He added water slowly until the mud was like dough. Grandpa said: “Not runny, not dry… that’s it!”"
+],
+[
+"Pour in all the water at once",
+"The mud became far too runny. Grandpa laughed and added more soil: “Next time, slowly.”"
+]
+]
+],
+[
+"Omar started building a small wall in the courtyard to practise.",
+"How should Omar build his wall?",
+[
+[
+"One layer, then wait for it to dry",
+"He built one layer and waited a day. The next day he built the second one on top, and the wall stood firm."
+],
+[
+"Build all the layers today",
+"He built the layers quickly, and the soft wall leaned and fell. Grandpa said: “Mud teaches us patience.”"
+],
+[
+"Use ready-made bricks dried in the sun",
+"He stacked the bricks and fixed them with mud. Grandpa said: “Mud bricks are another old way of building, a little faster.”"
+]
+]
+],
+[
+"Before the little wall could dry, clouds began to gather in the sky.",
+"What should Omar do?",
+[
+[
+"Cover it with palm fronds",
+"He gathered dry palm fronds and covered the wall. A light rain fell, and the wall stayed whole. He said: “Getting ready before a problem protects us from it.”"
+],
+[
+"Cover it with a big plastic sheet",
+"He covered it and held down the edges with stones. Grandpa said: “Excellent idea. What matters is keeping the water out.”"
+],
+[
+"Keep building, fast",
+"He built faster, but the rain soaked the soft mud and the wall leaned. He laughed with Fatimah, and they decided to build again after the rain."
+]
+]
+],
+[
+"Omar visited the historic Emirate Palace in Najran, a big mud building with towers.",
+"What should Omar notice in the palace?",
+[
+[
+"How thick the walls are",
+"He stretched out his arm and couldn’t reach across the wall. The guide said: “Thick walls keep it cool in summer.”"
+],
+[
+"The towers at the corners",
+"The guide said: “The towers were lookouts, and they also strengthen the building’s corners.”"
+],
+[
+"The courtyard in the middle of the palace",
+"He saw a wide courtyard surrounded by rooms. The guide said: “The courtyard lets light and air into the rooms around it.”"
+]
+]
+],
+[
+"They travelled to Hima, where caravans used to drink from ancient wells.",
+"What should Omar do in Hima?",
+[
+[
+"Look at the stones of the wells",
+"He saw stones laid around the mouth of the well. Grandpa said: “Ancient builders laid them, and they still stand firm.”"
+],
+[
+"Read about the carvings around it",
+"He read that the drawings and writing at Hima go back thousands of years, and that the site is on UNESCO’s list."
+],
+[
+"Imagine a caravan arriving",
+"He imagined tired camels drinking and travellers carving their names on the rock. He said: “This place was like a rest stop!”"
+]
+]
+],
+[
+"Grandpa asked Omar to help him repair an old wall that had cracked after the rain.",
+"How should Omar help with the repair?",
+[
+[
+"Clean the dust out of the crack",
+"He cleaned the crack with a brush. Grandpa said: “New mud only sticks to a clean surface.”"
+],
+[
+"Fill the crack with new mud",
+"He pressed mud into the crack with his hands and smoothed it. Grandpa said: “You have a builder’s hands now.”"
+],
+[
+"Ask how often a mud house needs repairs",
+"Grandpa said: “We check it after every rainy season. A mud house is like a friend: it always needs a visit.”"
+]
+]
+],
+[
+"Omar went with Fatimah to the Al-Ukhdood archaeological site and saw the remains of stone houses and walls.",
+"What should Omar notice with a builder’s eye?",
+[
+[
+"The big carved stones",
+"He saw stones cut into straight shapes. He said: “Ancient builders knew how to cut stone precisely!”"
+],
+[
+"The house foundations",
+"He saw square foundations side by side. Grandpa said: “From the foundation we can tell how big a house was and how many rooms it had.”"
+],
+[
+"Compare stone with mud",
+"Grandpa said: “Stone stands up better to rain, and mud stays cooler in summer. Each material has its place.”"
+]
+]
+],
+[
+"Omar decided to build a small model of Najran’s tall mud house.",
+"What should Omar add to his model?",
+[
+[
+"Small windows trimmed with white",
+"He made small windows and painted white around them. Fatimah said: “It looks exactly like our house!”"
+],
+[
+"Several storeys",
+"He built four storeys, each a little smaller than the one below, as Grandpa taught him."
+],
+[
+"A roof where the family sits",
+"He made a small roof with a low wall around it. He said: “This is where they spend summer nights!”"
+]
+]
+],
+[
+"The model was finished, and it was time for the last choice.",
+"What should Omar do with his model?",
+[
+[
+"Show it at the school science fair",
+"He explained to visitors how a mud house stays cool and how it’s built layer by layer. Everyone loved it. Omar learned that our grandparents’ knowledge is real science."
+],
+[
+"Give it to his builder grandfather",
+"Grandpa put it on a shelf in the majlis and told every guest: “My grandson the builder made this.” Omar learned that a craft lives on when grandchildren learn it."
+],
+[
+"Decide to become an engineer who protects heritage",
+"He wrote in his notebook: “I will become an engineer and protect Najran’s mud houses.” Omar learned that the past needs someone to build its future."
+]
+]
+]
+]
 }
 };
